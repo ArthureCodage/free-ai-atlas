@@ -13,21 +13,21 @@
     "windows",
     "macos"
   ],
-  "homepage": "https://msty.app",
+  "homepage": "https://msty.ai/",
   "account_required": false,
   "card_required": false,
-  "commercial_use": "check-license",
+  "commercial_use": "no",
   "privacy": "local",
   "license": "proprietary",
-  "limits": "Free for personal use; Pro version has additional features.",
-  "limits_fr": "Gratuit pour usage personnel; la version Pro a des fonctionnalités supplémentaires.",
+  "limits": "Msty Studio Desktop has a free plan for personal, non-commercial use, with some features limited; work use and advanced features need a paid Aurum license.",
+  "limits_fr": "Msty Studio Desktop a une offre gratuite pour un usage personnel et non commercial, avec certaines fonctions limitées; l’usage au travail et les fonctions avancées demandent une licence Aurum payante.",
   "caveats": [
-    "Commercial use requires license.",
-    "Limited to supported platforms."
+    "The free license excludes use for paid work; Aurum licenses are the commercial option.",
+    "Several features are limited or unavailable on the free plan."
   ],
   "caveats_fr": [
-    "L'usage commercial nécessite une licence.",
-    "Limité aux plateformes supportées."
+    "La licence gratuite exclut l’usage pour un travail rémunéré; les licences Aurum sont l’option commerciale.",
+    "Plusieurs fonctions sont limitées ou absentes dans l’offre gratuite."
   ],
   "tags": [
     "chatbot",
@@ -36,11 +36,11 @@
     "desktop"
   ],
   "source": {
-    "url": "https://msty.app",
+    "url": "https://msty.ai/terms/",
     "type": "official-docs",
     "official": true
   },
-  "last_verified": "2026-09-26",
+  "last_verified": "2026-12-12",
   "status": "active",
   "confidence": "high"
 }

@@ -75,7 +75,7 @@ Google's developer API offers free input and output tokens on selected models wi
 - **Limits:** Only selected models and features have a free tier; quotas and feature availability vary by model and region.
 - **License:** Variable or proprietary
 - **Privacy:** provider-processed
-- **Verified:** 2026-09-26 — [official source](https://ai.google.dev/gemini-api/docs/pricing)
+- **Verified:** 2026-12-12 — [official source](https://ai.google.dev/gemini-api/docs/pricing)
 
 **Caveats**
 
@@ -106,7 +106,7 @@ A hosted inference API focused on fast responses, with model-specific free-plan 
 - **Limits:** Limits are applied at organization level and vary by model across requests per minute/day and tokens per minute/day.
 - **License:** Variable or proprietary
 - **Privacy:** provider-processed
-- **Verified:** 2026-09-26 — [official source](https://console.groq.com/docs/rate-limits)
+- **Verified:** 2026-12-12 — [official source](https://console.groq.com/docs/rate-limits)
 
 **Caveats**
 
@@ -121,7 +121,7 @@ An OpenAI-compatible hosted API and chat interface that routes requests to a rot
 - **Limits:** The base free plan lists 25+ free models and 50 requests per day; model availability and provider capacity can change.
 - **License:** Variable or proprietary
 - **Privacy:** provider-processed
-- **Verified:** 2026-09-26 — [official source](https://openrouter.ai/pricing)
+- **Verified:** 2026-12-12 — [official source](https://openrouter.ai/pricing)
 
 **Caveats**
 
@@ -201,7 +201,7 @@ A general-purpose hosted assistant with web search and limited access to files, 
 - **Limits:** The $0 plan includes limited access to advanced models and features; availability and caps can change.
 - **License:** Variable or proprietary
 - **Privacy:** provider-processed
-- **Verified:** 2026-09-26 — [official source](https://openai.com/chatgpt/pricing)
+- **Verified:** 2026-12-12 — [official source](https://openai.com/chatgpt/pricing)
 
 **Caveats**
 
@@ -213,10 +213,10 @@ Anthropic's hosted assistant offers a free version for supported locations, with
 
 - **Best for:** Writing, analysis, and careful document work
 - **Free access:** Freemium
-- **Limits:** Free usage is session-limited and can vary with demand, conversation length, files, and model capacity.
+- **Limits:** Free usage is limited per session, with less usage than Pro; the number of messages varies with message length and attached files.
 - **License:** Variable or proprietary
 - **Privacy:** provider-processed
-- **Verified:** 2026-09-26 — [official source](https://support.claude.com/en/articles/8325606-what-is-the-pro-plan)
+- **Verified:** 2026-12-12 — [official source](https://support.claude.com/en/articles/8325606-what-is-the-pro-plan)
 
 **Caveats**
 
@@ -231,7 +231,7 @@ Google's hosted assistant provides standard access without an AI subscription, i
 - **Limits:** Standard limits are compute-based, refresh over time, and may change with testing, demand, and feature availability.
 - **License:** Variable or proprietary
 - **Privacy:** provider-processed
-- **Verified:** 2026-09-26 — [official source](https://support.google.com/gemini/answer/16275805?hl=en)
+- **Verified:** 2026-12-12 — [official source](https://support.google.com/gemini/answer/16275805?hl=en)
 
 **Caveats**
 
@@ -259,15 +259,15 @@ A desktop application for running local AI chatbots with support for multiple LL
 
 - **Best for:** Modern local AI chatbot interface
 - **Free access:** Free tier
-- **Limits:** Free for personal use; Pro version has additional features.
+- **Limits:** Msty Studio Desktop has a free plan for personal, non-commercial use, with some features limited; work use and advanced features need a paid Aurum license.
 - **License:** proprietary
 - **Privacy:** local
-- **Verified:** 2026-09-26 — [official source](https://msty.app)
+- **Verified:** 2026-12-12 — [official source](https://msty.ai/terms/)
 
 **Caveats**
 
-- Commercial use requires license.
-- Limited to supported platforms.
+- The free license excludes use for paid work; Aurum licenses are the commercial option.
+- Several features are limited or unavailable on the free plan.
 
 ## Open WebUI
 
@@ -295,7 +295,7 @@ An answer engine whose Standard free plan offers practically unlimited basic sea
 - **Limits:** Basic searches are practically unlimited; Pro searches and file uploads are tightly limited on Standard.
 - **License:** Variable or proprietary
 - **Privacy:** provider-processed
-- **Verified:** 2026-09-26 — [official source](https://www.perplexity.ai/help-center/en/articles/11187416-which-perplexity-subscription-plan-is-right-for-you)
+- **Verified:** 2026-12-12 — [official source](https://www.perplexity.ai/help-center/en/articles/11187416-which-perplexity-subscription-plan-is-right-for-you)
 
 **Caveats**
 
@@ -374,7 +374,7 @@ A hosted Jupyter notebook environment requiring no setup, with free-of-charge ac
 - **Limits:** Free resources are not guaranteed or unlimited; hardware, idle timeouts, maximum runtime, and usage caps fluctuate.
 - **License:** Variable or proprietary
 - **Privacy:** provider-processed
-- **Verified:** 2026-09-26 — [official source](https://research.google.com/colaboratory/faq.html)
+- **Verified:** 2026-12-12 — [official source](https://research.google.com/colaboratory/faq.html)
 
 **Caveats**
 
@@ -389,7 +389,7 @@ A hosted notebook environment with free accelerator access for machine-learning 
 - **Limits:** The official guide describes a weekly GPU quota around 30 hours or sometimes higher, depending on demand and resources.
 - **License:** Variable or proprietary
 - **Privacy:** provider-processed
-- **Verified:** 2026-09-26 — [official source](https://www.kaggle.com/docs/efficient-gpu-usage)
+- **Verified:** 2026-12-12 — [official source](https://www.kaggle.com/docs/efficient-gpu-usage)
 
 **Caveats**
 
@@ -597,7 +597,7 @@ A free, ad-free course covering transformers, datasets, tokenizers, model sharin
 - **Limits:** The course is free and self-paced; running exercises may require a local environment or a separate notebook service.
 - **License:** Apache-2.0
 - **Privacy:** provider-processed
-- **Verified:** 2026-09-26 — [official source](https://huggingface.co/learn/llm-course/chapter1/1)
+- **Verified:** 2026-12-12 — [official source](https://huggingface.co/learn/llm-course/chapter1/1)
 
 **Caveats**
 
@@ -644,7 +644,7 @@ A free, example-first deep-learning course for people with coding experience, co
 - **Limits:** Course material is free; hands-on work uses local or third-party notebook compute with its own limits.
 - **License:** Variable or proprietary
 - **Privacy:** provider-processed
-- **Verified:** 2026-09-26 — [official source](https://course.fast.ai/)
+- **Verified:** 2026-12-12 — [official source](https://course.fast.ai/)
 
 **Caveats**
 
@@ -659,7 +659,7 @@ A free open-source AI and machine-learning curriculum with 950+ hands-on Jupyter
 - **Limits:** The curriculum is free to access without an account or credit card. Optional Google or GitHub sign-in is available to sync course progress. Every notebook can run in the browser through Pyodide, while heavier workloads such as fine-tuning and large-model inference may require additional compute or external services such as Google Colab or Kaggle.
 - **License:** MIT
 - **Privacy:** configurable
-- **Verified:** 2026-08-16 — [official source](https://github.com/PavanMudigonda/zero-to-ai)
+- **Verified:** 2026-12-12 — [official source](https://github.com/PavanMudigonda/zero-to-ai)
 
 **Caveats**
 
@@ -721,15 +721,15 @@ A desktop application for running local LLMs with a user-friendly interface and 
 
 - **Best for:** Easy local LLM hosting
 - **Free access:** Free tier
-- **Limits:** Free for personal use; commercial license required for business use.
+- **Limits:** Free to use at home and at work since July 2025; the app terms limit use to personal and internal business purposes and do not allow offering it to others as a hosted service.
 - **License:** proprietary
 - **Privacy:** local
-- **Verified:** 2026-09-26 — [official source](https://lmstudio.ai)
+- **Verified:** 2026-12-12 — [official source](https://lmstudio.ai/app-terms)
 
 **Caveats**
 
-- Commercial use requires license.
-- Limited model customization.
+- Reselling or hosting LM Studio as a service for others is not allowed by the app terms.
+- Each downloaded model keeps its own license, which you must respect.
 
 ## LocalAI
 
@@ -897,15 +897,16 @@ A platform for sharing and discovering AI art models, especially for Stable Diff
 
 - **Best for:** Discovering AI art models
 - **Free access:** Free tier
-- **Limits:** Free tier has download limits; paid plans available.
+- **Limits:** A free account can upload, download, generate and earn Buzz; paid memberships add higher limits, a monthly Buzz grant and other perks.
 - **License:** varies
 - **Privacy:** provider-processed
-- **Verified:** 2026-09-26 — [official source](https://civitai.com)
+- **Verified:** 2026-12-12 — [official source](https://education.civitai.com/civitais-guide-to-membership-tiers/)
 
 **Caveats**
 
-- Requires account for full access.
+- Requires an account for full access.
 - Model licenses vary.
+- Membership tiers and limits change over time.
 
 ## Hugging Face Hub
 
@@ -916,7 +917,7 @@ A platform for hosting and sharing machine learning models, datasets, and spaces
 - **Limits:** Free tier has storage and compute limits; paid plans available.
 - **License:** Apache-2.0
 - **Privacy:** provider-processed
-- **Verified:** 2026-09-26 — [official source](https://github.com/huggingface/huggingface_hub)
+- **Verified:** 2026-12-12 — [official source](https://github.com/huggingface/huggingface_hub)
 
 **Caveats**
 
@@ -1010,9 +1011,9 @@ A free text-to-speech service using Microsoft Edge's online TTS API with support
 - **Best for:** Free text-to-speech with natural voices
 - **Free access:** Free tier
 - **Limits:** Limited to available Microsoft Edge voices; requires internet connection.
-- **License:** GPL-3.0
+- **License:** LGPL-3.0
 - **Privacy:** provider-processed
-- **Verified:** 2026-09-26 — [official source](https://github.com/rany2/edge-tts)
+- **Verified:** 2026-12-12 — [official source](https://github.com/rany2/edge-tts)
 
 **Caveats**
 
@@ -1025,15 +1026,16 @@ A free tier text-to-speech service with highly realistic voice synthesis and sup
 
 - **Best for:** High-quality text-to-speech with free tier
 - **Free access:** Free tier
-- **Limits:** Free tier limited to 10,000 characters per month; paid plans available.
+- **Limits:** The free plan includes 10,000 credits per month; paid plans add more credits and a commercial license.
 - **License:** proprietary
 - **Privacy:** provider-processed
-- **Verified:** 2026-09-26 — [official source](https://elevenlabs.io)
+- **Verified:** 2026-12-12 — [official source](https://elevenlabs.io/pricing)
 
 **Caveats**
 
 - Requires account for access.
-- Free tier has character limits.
+- Free tier has monthly credit limits.
+- The commercial license is listed from the paid Starter plan.
 
 ## Faster Whisper
 

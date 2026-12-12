@@ -20,15 +20,17 @@
   "commercial_use": "check-license",
   "privacy": "provider-processed",
   "license": "varies",
-  "limits": "Free tier has download limits; paid plans available.",
-  "limits_fr": "Le tier gratuit a des limites de téléchargement; des plans payants disponibles.",
+  "limits": "A free account can upload, download, generate and earn Buzz; paid memberships add higher limits, a monthly Buzz grant and other perks.",
+  "limits_fr": "Un compte gratuit permet de téléverser, télécharger, générer et gagner des Buzz; les abonnements payants ajoutent des limites plus élevées, des Buzz chaque mois et d’autres avantages.",
   "caveats": [
-    "Requires account for full access.",
-    "Model licenses vary."
+    "Requires an account for full access.",
+    "Model licenses vary.",
+    "Membership tiers and limits change over time."
   ],
   "caveats_fr": [
     "Nécessite un compte pour un accès complet.",
-    "Les licences des modèles varient."
+    "Les licences des modèles varient.",
+    "Les niveaux d’abonnement et leurs limites changent avec le temps."
   ],
   "tags": [
     "models",
@@ -37,11 +39,11 @@
     "community"
   ],
   "source": {
-    "url": "https://civitai.com",
+    "url": "https://education.civitai.com/civitais-guide-to-membership-tiers/",
     "type": "official-docs",
     "official": true
   },
-  "last_verified": "2026-09-26",
+  "last_verified": "2026-12-12",
   "status": "active",
   "confidence": "high"
 }
