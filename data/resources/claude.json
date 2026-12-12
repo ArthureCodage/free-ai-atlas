@@ -20,8 +20,8 @@
   "commercial_use": "depends",
   "privacy": "provider-processed",
   "license": null,
-  "limits": "Free usage is session-limited and can vary with demand, conversation length, files, and model capacity.",
-  "limits_fr": "L’usage gratuit est limité par session et varie selon la demande, la longueur des conversations, les fichiers et la capacité du modèle.",
+  "limits": "Free usage is limited per session, with less usage than Pro; the number of messages varies with message length and attached files.",
+  "limits_fr": "L’usage gratuit est limité par session, avec moins d’utilisation que l’offre Pro; le nombre de messages varie selon la longueur des messages et les fichiers joints.",
   "caveats": [
     "Claude API usage is separate and is not included with the consumer free plan."
   ],
@@ -39,7 +39,7 @@
     "type": "official-docs",
     "official": true
   },
-  "last_verified": "2026-09-26",
+  "last_verified": "2026-12-12",
   "status": "active",
   "confidence": "high"
 }

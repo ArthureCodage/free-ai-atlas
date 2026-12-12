@@ -19,7 +19,7 @@
   "card_required": false,
   "commercial_use": "check-license",
   "privacy": "provider-processed",
-  "license": "GPL-3.0",
+  "license": "LGPL-3.0",
   "limits": "Limited to available Microsoft Edge voices; requires internet connection.",
   "limits_fr": "Limité aux voix Microsoft Edge disponibles; nécessite une connexion Internet.",
   "caveats": [
@@ -41,7 +41,7 @@
     "type": "official-repository",
     "official": true
   },
-  "last_verified": "2026-09-26",
+  "last_verified": "2026-12-12",
   "status": "active",
   "confidence": "high"
 }
