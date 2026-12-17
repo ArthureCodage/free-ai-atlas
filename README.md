@@ -15,9 +15,9 @@
 </p>
 
 <p align="center">
-  <img alt="Resources" src="https://img.shields.io/badge/resources-76-7c5cff">
+  <img alt="Resources" src="https://img.shields.io/badge/resources-77-7c5cff">
   <img alt="Categories" src="https://img.shields.io/badge/categories-17-19c6a3">
-  <img alt="Latest verification" src="https://img.shields.io/badge/latest%20verification-2026-11-10-f4b942">
+  <img alt="Latest verification" src="https://img.shields.io/badge/latest%20verification-2026-12-17-f4b942">
   <img alt="Content license CC0" src="https://img.shields.io/badge/data%20%26%20content-CC0-0b7285">
   <img alt="Code license MIT" src="https://img.shields.io/badge/code-MIT-0b7285">
 </p>
@@ -64,6 +64,7 @@ Every entry records what “free” means, its real limits, privacy model, requi
 | [Gemini Developer API](https://ai.google.dev/) | api | Free tier | cloud | intermediate | 2026-09-26 |
 | [GitHub Models](https://docs.github.com/en/github-models) | api | Free tier | cloud | intermediate | 2026-09-26 |
 | [Groq API Free Plan](https://console.groq.com/) | api | Free tier | cloud | intermediate | 2026-09-26 |
+| [Health Vietnam MCP](https://healthvietnam.com/ai-agent) | api | Free tier | cloud | beginner | 2026-12-17 |
 | [OpenRouter Free Models](https://openrouter.ai/models?pricing=free) | api | Free tier | cloud | intermediate | 2026-09-26 |
 | [Gradio](https://github.com/gradio-app/gradio) | app-builder | Open source | local | beginner | 2026-11-10 |
 | [Langflow](https://github.com/langflow-ai/langflow) | app-builder | Open source | local | beginner | 2026-11-10 |

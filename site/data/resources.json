@@ -1,12 +1,12 @@
 {
   "meta": {
-    "resource_count": 76,
+    "resource_count": 77,
     "category_count": 17,
-    "latest_verification": "2026-11-10",
+    "latest_verification": "2026-12-17",
     "open_source_count": 57,
     "local_count": 54,
-    "no_account_count": 62,
-    "high_confidence_count": 73
+    "no_account_count": 63,
+    "high_confidence_count": 74
   },
   "resources": [
     {
@@ -335,6 +335,56 @@
         "official": true
       },
       "last_verified": "2026-09-26",
+      "status": "active",
+      "confidence": "high"
+    },
+    {
+      "id": "health-vietnam-mcp",
+      "name": "Health Vietnam MCP",
+      "description": "Zero-auth read-only Remote MCP server and JSON tools API providing 41 WHO Asia-Pacific clinical and nutrition calculators, ICD-10/WHO ATC knowledge graph lookups, and evidence-based medical guides across 8 languages, paired with open SKILL.md agent skills.",
+      "description_fr": "Serveur MCP distant en lecture seule et API JSON sans authentification proposant 41 calculateurs cliniques et nutritionnels OMS Asie-Pacifique, des fiches CIM-10/ATC et des guides médicaux multilingues en 8 langues, accompagnés de compétences SKILL.md ouvertes.",
+      "best_for": "Grounding AI agents with clinical calculators, nutrition targets, and multilingual health references",
+      "best_for_fr": "Ancrer les agents IA avec des calculateurs cliniques, des objectifs nutritionnels et des guides de santé multilingues",
+      "category": "api",
+      "free_type": "free-tier",
+      "access": "cloud",
+      "difficulty": "beginner",
+      "platforms": [
+        "web",
+        "windows",
+        "macos",
+        "linux"
+      ],
+      "homepage": "https://healthvietnam.com/ai-agent",
+      "account_required": false,
+      "card_required": false,
+      "commercial_use": "depends",
+      "privacy": "provider-processed",
+      "license": "CC-BY-4.0",
+      "limits": "Read-only remote MCP endpoint (https://healthvietnam.com/mcp) and REST tools are free with no account or API key; educational reference only (not medical diagnosis) and bulk automated scrapers are blocked via User-Agent policy.",
+      "limits_fr": "Le point d’accès MCP distant en lecture seule (https://healthvietnam.com/mcp) et les outils REST sont gratuits sans compte ni clé API ; usage éducatif uniquement et blocage des robots de scraping non vérifiés.",
+      "caveats": [
+        "Clinical calculators and medical guides are informational support only and do not constitute medical diagnosis or treatment.",
+        "Knowledge base and hospital/job directory focus primarily on Vietnam and Southeast Asia (WHO WPRO Asia-Pacific cutoffs), though available in English and Chinese as well."
+      ],
+      "caveats_fr": [
+        "Les calculateurs cliniques et guides médicaux sont fournis à titre informatif uniquement et ne remplacent pas un avis médical.",
+        "La base documentaire et les offres d’emploi ciblent principalement le Vietnam et l’Asie du Sud-Est (seuils OMS Asie-Pacifique), avec prise en charge de l’anglais et du chinois."
+      ],
+      "tags": [
+        "mcp",
+        "api",
+        "healthcare",
+        "nutrition",
+        "clinical-calculators",
+        "agent-skills"
+      ],
+      "source": {
+        "url": "https://github.com/healthvietnam/healthvietnam.com",
+        "type": "official-repository",
+        "official": true
+      },
+      "last_verified": "2026-12-17",
       "status": "active",
       "confidence": "high"
     },
