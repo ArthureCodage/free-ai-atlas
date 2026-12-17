@@ -112,6 +112,22 @@ A hosted inference API focused on fast responses, with model-specific free-plan 
 
 - Exact limits shown in the account can differ from the public summary and may change.
 
+## Health Vietnam MCP
+
+Zero-auth read-only Remote MCP server and JSON tools API providing 41 WHO Asia-Pacific clinical and nutrition calculators, ICD-10/WHO ATC knowledge graph lookups, and evidence-based medical guides across 8 languages, paired with open SKILL.md agent skills.
+
+- **Best for:** Grounding AI agents with clinical calculators, nutrition targets, and multilingual health references
+- **Free access:** Free tier
+- **Limits:** Read-only remote MCP endpoint (https://healthvietnam.com/mcp) and REST tools are free with no account or API key; educational reference only (not medical diagnosis) and bulk automated scrapers are blocked via User-Agent policy.
+- **License:** CC-BY-4.0
+- **Privacy:** provider-processed
+- **Verified:** 2026-12-17 — [official source](https://github.com/healthvietnam/healthvietnam.com)
+
+**Caveats**
+
+- Clinical calculators and medical guides are informational support only and do not constitute medical diagnosis or treatment.
+- Knowledge base and hospital/job directory focus primarily on Vietnam and Southeast Asia (WHO WPRO Asia-Pacific cutoffs), though available in English and Chinese as well.
+
 ## OpenRouter Free Models
 
 An OpenAI-compatible hosted API and chat interface that routes requests to a rotating collection of zero-cost models through free variants and a free-model router.

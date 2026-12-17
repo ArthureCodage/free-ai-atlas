@@ -2,19 +2,19 @@
 
 This file is generated from the catalog source records.
 
-- **Resources:** 76
-- **Latest verification:** 2026-11-10
+- **Resources:** 77
+- **Latest verification:** 2026-12-17
 - **Open source:** 57
 - **Local-first:** 54
-- **No account required:** 62
-- **High confidence:** 73
+- **No account required:** 63
+- **High confidence:** 74
 
 ## Categories
 
 | Value | Resources |
 |---|---:|
 | agents | 4 |
-| api | 4 |
+| api | 5 |
 | app-builder | 3 |
 | assistant | 8 |
 | coding | 4 |
@@ -36,7 +36,7 @@ This file is generated from the catalog source records.
 | Value | Resources |
 |---|---:|
 | free-compute | 2 |
-| free-tier | 13 |
+| free-tier | 14 |
 | freemium | 4 |
 | open-source | 57 |
 
@@ -44,7 +44,7 @@ This file is generated from the catalog source records.
 
 | Value | Resources |
 |---|---:|
-| cloud | 21 |
+| cloud | 22 |
 | hybrid | 1 |
 | local | 54 |
 
@@ -53,5 +53,5 @@ This file is generated from the catalog source records.
 | Value | Resources |
 |---|---:|
 | advanced | 9 |
-| beginner | 27 |
+| beginner | 28 |
 | intermediate | 40 |

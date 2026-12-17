@@ -112,6 +112,22 @@ Une API d’inférence hébergée axée sur la rapidité, avec des limites gratu
 
 - Les limites exactes du compte peuvent différer du résumé public et être modifiées.
 
+## Health Vietnam MCP
+
+Serveur MCP distant en lecture seule et API JSON sans authentification proposant 41 calculateurs cliniques et nutritionnels OMS Asie-Pacifique, des fiches CIM-10/ATC et des guides médicaux multilingues en 8 langues, accompagnés de compétences SKILL.md ouvertes.
+
+- **Idéal pour:** Ancrer les agents IA avec des calculateurs cliniques, des objectifs nutritionnels et des guides de santé multilingues
+- **Gratuité:** Offre gratuite
+- **Limites:** Le point d’accès MCP distant en lecture seule (https://healthvietnam.com/mcp) et les outils REST sont gratuits sans compte ni clé API ; usage éducatif uniquement et blocage des robots de scraping non vérifiés.
+- **Licence:** CC-BY-4.0
+- **Confidentialité:** provider-processed
+- **Vérifié:** 2026-12-17 — [source officielle](https://github.com/healthvietnam/healthvietnam.com)
+
+**À savoir**
+
+- Les calculateurs cliniques et guides médicaux sont fournis à titre informatif uniquement et ne remplacent pas un avis médical.
+- La base documentaire et les offres d’emploi ciblent principalement le Vietnam et l’Asie du Sud-Est (seuils OMS Asie-Pacifique), avec prise en charge de l’anglais et du chinois.
+
 ## OpenRouter Free Models
 
 Une API hébergée compatible OpenAI et une interface de clavardage qui acheminent les requêtes vers une collection variable de modèles gratuits.
