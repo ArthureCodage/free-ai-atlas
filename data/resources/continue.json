@@ -18,11 +18,11 @@
   "license": "Apache-2.0",
   "limits": "Performance depends on hardware and selected LLM provider.",
   "limits_fr": "Les performances dépendent du matériel et du fournisseur LLM sélectionné.",
-  "caveats": ["Requires API keys for external LLM providers.", "Some features are in beta."],
-  "caveats_fr": ["Nécessite des clés API pour les fournisseurs LLM externes.", "Certaines fonctionnalités sont en bêta."],
+  "caveats": ["The official README states that the repository is no longer actively maintained; 2.0.0 is the final release.", "Requires API keys for external LLM providers.", "Some features are in beta."],
+  "caveats_fr": ["Le README officiel indique que le dépôt n'est plus activement maintenu; la version 2.0.0 est la dernière.", "Nécessite des clés API pour les fournisseurs LLM externes.", "Certaines fonctionnalités sont en bêta."],
   "tags": ["coding", "ide", "vscode", "jetbrains"],
   "source": {"url": "https://github.com/continuedev/continue", "type": "official-repository", "official": true},
-  "last_verified": "2026-11-10",
-  "status": "active",
+  "last_verified": "2026-12-31",
+  "status": "deprecated",
   "confidence": "high"
 }

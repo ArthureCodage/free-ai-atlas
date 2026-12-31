@@ -25,10 +25,14 @@ docker compose down
 
 The named volumes preserve models and application data. `docker compose down -v` deletes those volumes and is intentionally not part of the normal instructions.
 
+## Upgrading from an earlier version
+
+Open WebUI releases after v0.11.0 change the database schema, and v0.13.5 converts existing chat history. Older versions cannot read the converted data, so back up the `open-webui-data` volume before you pull the new images.
+
 ## Security notes
 
 - The Compose file binds to `127.0.0.1`; do not change it to a public interface casually.
 - Create an Open WebUI administrator account on first launch.
 - Review Open WebUI's current branding-protected license before redistribution or rebranding.
-- Pin updates deliberately, read release notes, and back up the `open-webui` volume first.
+- Pin updates deliberately, read release notes, and back up the `open-webui-data` volume first.
 - The included configuration is CPU-compatible. GPU passthrough is vendor and host specific.

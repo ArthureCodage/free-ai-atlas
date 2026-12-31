@@ -18,11 +18,11 @@
   "license": "MPL-2.0",
   "limits": "Performance depends on hardware; GPU recommended.",
   "limits_fr": "Les performances dépendent du matériel; GPU recommandé.",
-  "caveats": ["Requires GPU for optimal performance.", "Voice cloning requires training data."],
-  "caveats_fr": ["Nécessite un GPU pour des performances optimales.", "Le clonage de voix nécessite des données d'entraînement."],
+  "caveats": ["No commits have been pushed to the official repository since August 2024.", "Requires GPU for optimal performance.", "Voice cloning requires training data."],
+  "caveats_fr": ["Aucun commit n'a été poussé dans le dépôt officiel depuis août 2024.", "Nécessite un GPU pour des performances optimales.", "Le clonage de voix nécessite des données d'entraînement."],
   "tags": ["speech", "tts", "voice-cloning", "multilingual"],
   "source": {"url": "https://github.com/coqui-ai/TTS", "type": "official-repository", "official": true},
-  "last_verified": "2026-11-10",
-  "status": "active",
+  "last_verified": "2026-12-31",
+  "status": "watch",
   "confidence": "high"
 }

@@ -12,6 +12,7 @@ ROOT = Path(__file__).resolve().parents[1]
 SCRIPTS = ROOT / "scripts"
 sys.path.insert(0, str(SCRIPTS))
 
+from build import STATUS_LABELS, STATUS_LABELS_FR, catalog_markdown, markdown_table  # noqa: E402
 from catalog import load_resources  # noqa: E402
 from validate import validate  # noqa: E402
 from stale_report import DEFAULT_MAX_AGE  # noqa: E402
@@ -67,6 +68,18 @@ class CatalogTests(unittest.TestCase):
             check=False,
         )
         self.assertEqual(completed.returncode, 0, completed.stderr)
+
+    def test_non_active_statuses_are_visible_in_markdown(self) -> None:
+        for item in load_resources():
+            for french, labels in ((False, STATUS_LABELS), (True, STATUS_LABELS_FR)):
+                table = markdown_table([item], french=french)
+                catalog = catalog_markdown([item], french=french)
+                if item["status"] == "active":
+                    self.assertNotIn("— **", table, item["id"])
+                else:
+                    label = labels[item["status"]]
+                    self.assertIn(f"— **{label}**", table, item["id"])
+                    self.assertIn(f":** {label}\n", catalog, item["id"])
 
     def test_every_free_type_has_a_review_target(self) -> None:
         free_types = {item["free_type"] for item in load_resources()}

@@ -4,29 +4,34 @@ This document helps you choose the right local AI tools based on your hardware.
 
 ## Hardware tiers
 
+The model names below are examples from the [Ollama library](https://ollama.com/library), checked on 2026-12-31. Check each model's license before use.
+
 ### Basic (8GB RAM, no GPU)
-- **Best for**: Small language models (3B-7B parameters)
-- **Recommended**: GPT4All, Ollama
-- **Models**: Phi-3 Mini, Llama 3.2 3B, Mistral 7B (quantized)
+- **Best for**: Small language models (1B-4B parameters)
+- **Recommended**: Ollama, llama.cpp
+- **Models**: Llama 3.2 3B, Qwen3.5 4B, Gemma 3 4B
 - **Use cases**: Simple chat, text generation, basic coding
 
-### Mid-range (16GB RAM, 4GB+ VRAM)
-- **Best for**: Medium language models (7B-13B parameters)
+### Mid-range (16GB RAM, 8GB VRAM)
+- **Best for**: Models around 8B parameters
 - **Recommended**: Ollama, llama.cpp, LocalAI
-- **Models**: Llama 3.1 8B, Mistral 7B, CodeLlama 7B
-- **Use cases**: Complex chat, coding, analysis, RAG
+- **Models**: Qwen3 8B, Gemma 4 E4B, Llama 3.1 8B
+- **Use cases**: Chat, coding help, analysis, RAG
 
-### High-end (32GB+ RAM, 8GB+ VRAM)
-- **Best for**: Large language models (13B-70B parameters)
-- **Recommended**: llama.cpp, vLLM, LocalAI
-- **Models**: Llama 3.1 70B (quantized), Mixtral 8x7B
-- **Use cases**: Advanced reasoning, long context, multimodal
+### High-end (32GB RAM, 12-16GB VRAM)
+- **Best for**: Models from 12B to 20B parameters
+- **Recommended**: Ollama, llama.cpp, vLLM
+- **Models**: Gemma 4 12B, Qwen3 14B, gpt-oss 20B (16GB VRAM)
+- **Use cases**: Stronger reasoning, coding, longer documents
 
 ### Professional (64GB+ RAM, 24GB+ VRAM)
-- **Best for**: Very large models (70B+ parameters)
-- **Recommended**: vLLM, TGI, LocalAI
-- **Models**: Llama 3.1 70B (full), CodeLlama 70B
-- **Use cases**: Production workloads, research, fine-tuning
+- **Best for**: Models from 24B to 32B parameters entirely in VRAM
+- **Recommended**: vLLM, llama.cpp, LocalAI
+- **Models**: Qwen3.5 27B, Gemma 4 31B, Qwen3 32B
+- **Use cases**: Shared local services, research, demanding coding work
+- **70B models**: A 4-bit Llama 3.3 70B is a 43GB download. On a 24GB card, part of it must run from system RAM, which is much slower. Unquantized (FP16) weights are 141GB and need several GPUs.
+
+No suitable GPU? See the [free GPU guide](free-gpu.md).
 
 ## GPU considerations
 
@@ -52,13 +57,18 @@ This document helps you choose the right local AI tools based on your hardware.
 
 ## Model selection guide
 
-| Model Size | RAM Needed | VRAM Needed | Speed | Quality |
-|---|---|---|---|---|
-| 3B | 4GB | 2GB | Fast | Basic |
-| 7B | 8GB | 4GB | Good | Good |
-| 13B | 16GB | 8GB | Moderate | Very Good |
-| 30B | 32GB | 12GB | Slow | Excellent |
-| 70B | 64GB | 24GB | Very Slow | Outstanding |
+Download sizes are those of the default quantized versions in the Ollama library on 2026-12-31. The memory column is an estimate: it adds room for a modest context, and long contexts need more.
+
+| Model size | Example | Download | Memory to plan for |
+|---|---|---|---|
+| 3B | Llama 3.2 3B | 2.0GB | 4GB |
+| 8B | Qwen3 8B | 5.2GB | 8GB |
+| 14B | Qwen3 14B | 9.3GB | 12GB |
+| 20B | gpt-oss 20B | 14GB | 16GB |
+| 32B | Qwen3 32B | 20GB | 24GB |
+| 70B | Llama 3.3 70B | 43GB | 48GB |
+
+For full speed, that memory must be VRAM, or unified memory on Apple Silicon. A model can also run partly or fully from system RAM, but more slowly.
 
 ## Getting started
 
