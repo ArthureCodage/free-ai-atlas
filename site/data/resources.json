@@ -2,7 +2,7 @@
   "meta": {
     "resource_count": 76,
     "category_count": 17,
-    "latest_verification": "2026-11-10",
+    "latest_verification": "2026-12-12",
     "open_source_count": 57,
     "local_count": 54,
     "no_account_count": 62,
@@ -240,7 +240,7 @@
         "type": "official-pricing",
         "official": true
       },
-      "last_verified": "2026-09-26",
+      "last_verified": "2026-12-12",
       "status": "active",
       "confidence": "high"
     },
@@ -334,7 +334,7 @@
         "type": "official-docs",
         "official": true
       },
-      "last_verified": "2026-09-26",
+      "last_verified": "2026-12-12",
       "status": "active",
       "confidence": "high"
     },
@@ -382,7 +382,7 @@
         "type": "official-pricing",
         "official": true
       },
-      "last_verified": "2026-09-26",
+      "last_verified": "2026-12-12",
       "status": "active",
       "confidence": "high"
     },
@@ -618,7 +618,7 @@
         "type": "official-pricing",
         "official": true
       },
-      "last_verified": "2026-09-26",
+      "last_verified": "2026-12-12",
       "status": "active",
       "confidence": "high"
     },
@@ -644,8 +644,8 @@
       "commercial_use": "depends",
       "privacy": "provider-processed",
       "license": null,
-      "limits": "Free usage is session-limited and can vary with demand, conversation length, files, and model capacity.",
-      "limits_fr": "L’usage gratuit est limité par session et varie selon la demande, la longueur des conversations, les fichiers et la capacité du modèle.",
+      "limits": "Free usage is limited per session, with less usage than Pro; the number of messages varies with message length and attached files.",
+      "limits_fr": "L’usage gratuit est limité par session, avec moins d’utilisation que l’offre Pro; le nombre de messages varie selon la longueur des messages et les fichiers joints.",
       "caveats": [
         "Claude API usage is separate and is not included with the consumer free plan."
       ],
@@ -663,7 +663,7 @@
         "type": "official-docs",
         "official": true
       },
-      "last_verified": "2026-09-26",
+      "last_verified": "2026-12-12",
       "status": "active",
       "confidence": "high"
     },
@@ -706,7 +706,7 @@
         "type": "official-docs",
         "official": true
       },
-      "last_verified": "2026-09-26",
+      "last_verified": "2026-12-12",
       "status": "active",
       "confidence": "high"
     },
@@ -772,21 +772,21 @@
         "windows",
         "macos"
       ],
-      "homepage": "https://msty.app",
+      "homepage": "https://msty.ai/",
       "account_required": false,
       "card_required": false,
-      "commercial_use": "check-license",
+      "commercial_use": "no",
       "privacy": "local",
       "license": "proprietary",
-      "limits": "Free for personal use; Pro version has additional features.",
-      "limits_fr": "Gratuit pour usage personnel; la version Pro a des fonctionnalités supplémentaires.",
+      "limits": "Msty Studio Desktop has a free plan for personal, non-commercial use, with some features limited; work use and advanced features need a paid Aurum license.",
+      "limits_fr": "Msty Studio Desktop a une offre gratuite pour un usage personnel et non commercial, avec certaines fonctions limitées; l’usage au travail et les fonctions avancées demandent une licence Aurum payante.",
       "caveats": [
-        "Commercial use requires license.",
-        "Limited to supported platforms."
+        "The free license excludes use for paid work; Aurum licenses are the commercial option.",
+        "Several features are limited or unavailable on the free plan."
       ],
       "caveats_fr": [
-        "L'usage commercial nécessite une licence.",
-        "Limité aux plateformes supportées."
+        "La licence gratuite exclut l’usage pour un travail rémunéré; les licences Aurum sont l’option commerciale.",
+        "Plusieurs fonctions sont limitées ou absentes dans l’offre gratuite."
       ],
       "tags": [
         "chatbot",
@@ -795,11 +795,11 @@
         "desktop"
       ],
       "source": {
-        "url": "https://msty.app",
+        "url": "https://msty.ai/terms/",
         "type": "official-docs",
         "official": true
       },
-      "last_verified": "2026-09-26",
+      "last_verified": "2026-12-12",
       "status": "active",
       "confidence": "high"
     },
@@ -892,7 +892,7 @@
         "type": "official-docs",
         "official": true
       },
-      "last_verified": "2026-09-26",
+      "last_verified": "2026-12-12",
       "status": "active",
       "confidence": "high"
     },
@@ -1122,7 +1122,7 @@
         "type": "official-docs",
         "official": true
       },
-      "last_verified": "2026-09-26",
+      "last_verified": "2026-12-12",
       "status": "active",
       "confidence": "high"
     },
@@ -1165,7 +1165,7 @@
         "type": "official-docs",
         "official": true
       },
-      "last_verified": "2026-09-26",
+      "last_verified": "2026-12-12",
       "status": "active",
       "confidence": "high"
     },
@@ -1773,7 +1773,7 @@
         "type": "official-docs",
         "official": true
       },
-      "last_verified": "2026-09-26",
+      "last_verified": "2026-12-12",
       "status": "active",
       "confidence": "high"
     },
@@ -1912,7 +1912,7 @@
         "type": "official-docs",
         "official": true
       },
-      "last_verified": "2026-09-26",
+      "last_verified": "2026-12-12",
       "status": "active",
       "confidence": "high"
     },
@@ -1966,7 +1966,7 @@
         "type": "official-repository",
         "official": true
       },
-      "last_verified": "2026-08-16",
+      "last_verified": "2026-12-12",
       "status": "active",
       "confidence": "high"
     },
@@ -2131,18 +2131,18 @@
       "homepage": "https://lmstudio.ai",
       "account_required": false,
       "card_required": false,
-      "commercial_use": "check-license",
+      "commercial_use": "yes",
       "privacy": "local",
       "license": "proprietary",
-      "limits": "Free for personal use; commercial license required for business use.",
-      "limits_fr": "Gratuit pour usage personnel; licence commerciale requise pour usage professionnel.",
+      "limits": "Free to use at home and at work since July 2025; the app terms limit use to personal and internal business purposes and do not allow offering it to others as a hosted service.",
+      "limits_fr": "Gratuit à la maison comme au travail depuis juillet 2025; les conditions de l’application limitent l’usage aux fins personnelles et aux besoins internes d’une entreprise, sans l’offrir à d’autres comme service hébergé.",
       "caveats": [
-        "Commercial use requires license.",
-        "Limited model customization."
+        "Reselling or hosting LM Studio as a service for others is not allowed by the app terms.",
+        "Each downloaded model keeps its own license, which you must respect."
       ],
       "caveats_fr": [
-        "L'usage commercial nécessite une licence.",
-        "Personnalisation des modèles limitée."
+        "Revendre ou héberger LM Studio comme service pour d’autres n’est pas permis par les conditions de l’application.",
+        "Chaque modèle téléchargé garde sa propre licence, qu’il faut respecter."
       ],
       "tags": [
         "local",
@@ -2151,11 +2151,11 @@
         "user-friendly"
       ],
       "source": {
-        "url": "https://lmstudio.ai",
+        "url": "https://lmstudio.ai/app-terms",
         "type": "official-docs",
         "official": true
       },
-      "last_verified": "2026-09-26",
+      "last_verified": "2026-12-12",
       "status": "active",
       "confidence": "high"
     },
@@ -2651,15 +2651,17 @@
       "commercial_use": "check-license",
       "privacy": "provider-processed",
       "license": "varies",
-      "limits": "Free tier has download limits; paid plans available.",
-      "limits_fr": "Le tier gratuit a des limites de téléchargement; des plans payants disponibles.",
+      "limits": "A free account can upload, download, generate and earn Buzz; paid memberships add higher limits, a monthly Buzz grant and other perks.",
+      "limits_fr": "Un compte gratuit permet de téléverser, télécharger, générer et gagner des Buzz; les abonnements payants ajoutent des limites plus élevées, des Buzz chaque mois et d’autres avantages.",
       "caveats": [
-        "Requires account for full access.",
-        "Model licenses vary."
+        "Requires an account for full access.",
+        "Model licenses vary.",
+        "Membership tiers and limits change over time."
       ],
       "caveats_fr": [
         "Nécessite un compte pour un accès complet.",
-        "Les licences des modèles varient."
+        "Les licences des modèles varient.",
+        "Les niveaux d’abonnement et leurs limites changent avec le temps."
       ],
       "tags": [
         "models",
@@ -2668,11 +2670,11 @@
         "community"
       ],
       "source": {
-        "url": "https://civitai.com",
+        "url": "https://education.civitai.com/civitais-guide-to-membership-tiers/",
         "type": "official-docs",
         "official": true
       },
-      "last_verified": "2026-09-26",
+      "last_verified": "2026-12-12",
       "status": "active",
       "confidence": "high"
     },
@@ -2719,7 +2721,7 @@
         "type": "official-repository",
         "official": true
       },
-      "last_verified": "2026-09-26",
+      "last_verified": "2026-12-12",
       "status": "active",
       "confidence": "high"
     },
@@ -2979,7 +2981,7 @@
       "card_required": false,
       "commercial_use": "check-license",
       "privacy": "provider-processed",
-      "license": "GPL-3.0",
+      "license": "LGPL-3.0",
       "limits": "Limited to available Microsoft Edge voices; requires internet connection.",
       "limits_fr": "Limité aux voix Microsoft Edge disponibles; nécessite une connexion Internet.",
       "caveats": [
@@ -3001,7 +3003,7 @@
         "type": "official-repository",
         "official": true
       },
-      "last_verified": "2026-09-26",
+      "last_verified": "2026-12-12",
       "status": "active",
       "confidence": "high"
     },
@@ -3027,15 +3029,17 @@
       "commercial_use": "check-license",
       "privacy": "provider-processed",
       "license": "proprietary",
-      "limits": "Free tier limited to 10,000 characters per month; paid plans available.",
-      "limits_fr": "Le tier gratuit est limité à 10 000 caractères par mois; des plans payants disponibles.",
+      "limits": "The free plan includes 10,000 credits per month; paid plans add more credits and a commercial license.",
+      "limits_fr": "L’offre gratuite inclut 10 000 crédits par mois; les offres payantes ajoutent des crédits et une licence commerciale.",
       "caveats": [
         "Requires account for access.",
-        "Free tier has character limits."
+        "Free tier has monthly credit limits.",
+        "The commercial license is listed from the paid Starter plan."
       ],
       "caveats_fr": [
         "Nécessite un compte pour l'accès.",
-        "Le tier gratuit a des limites de caractères."
+        "Le tier gratuit a une limite de crédits par mois.",
+        "La licence commerciale est indiquée à partir de l’offre payante Starter."
       ],
       "tags": [
         "speech",
@@ -3044,11 +3048,11 @@
         "cloud"
       ],
       "source": {
-        "url": "https://elevenlabs.io",
+        "url": "https://elevenlabs.io/pricing",
         "type": "official-docs",
         "official": true
       },
-      "last_verified": "2026-09-26",
+      "last_verified": "2026-12-12",
       "status": "active",
       "confidence": "high"
     },

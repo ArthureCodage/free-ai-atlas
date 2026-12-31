@@ -17,18 +17,18 @@
   "homepage": "https://lmstudio.ai",
   "account_required": false,
   "card_required": false,
-  "commercial_use": "check-license",
+  "commercial_use": "yes",
   "privacy": "local",
   "license": "proprietary",
-  "limits": "Free for personal use; commercial license required for business use.",
-  "limits_fr": "Gratuit pour usage personnel; licence commerciale requise pour usage professionnel.",
+  "limits": "Free to use at home and at work since July 2025; the app terms limit use to personal and internal business purposes and do not allow offering it to others as a hosted service.",
+  "limits_fr": "Gratuit à la maison comme au travail depuis juillet 2025; les conditions de l’application limitent l’usage aux fins personnelles et aux besoins internes d’une entreprise, sans l’offrir à d’autres comme service hébergé.",
   "caveats": [
-    "Commercial use requires license.",
-    "Limited model customization."
+    "Reselling or hosting LM Studio as a service for others is not allowed by the app terms.",
+    "Each downloaded model keeps its own license, which you must respect."
   ],
   "caveats_fr": [
-    "L'usage commercial nécessite une licence.",
-    "Personnalisation des modèles limitée."
+    "Revendre ou héberger LM Studio comme service pour d’autres n’est pas permis par les conditions de l’application.",
+    "Chaque modèle téléchargé garde sa propre licence, qu’il faut respecter."
   ],
   "tags": [
     "local",
@@ -37,11 +37,11 @@
     "user-friendly"
   ],
   "source": {
-    "url": "https://lmstudio.ai",
+    "url": "https://lmstudio.ai/app-terms",
     "type": "official-docs",
     "official": true
   },
-  "last_verified": "2026-09-26",
+  "last_verified": "2026-12-12",
   "status": "active",
   "confidence": "high"
 }
