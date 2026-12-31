@@ -8,7 +8,7 @@ Cette sélection donne beaucoup de capacités à une personne débutante, sans l
 | Recherche web | Perplexity | Les sources sont visibles et faciles à ouvrir. |
 | Découverte des modèles | Hugging Face Model Hub | Apprends à lire les fiches et les licences. |
 | Prototype de code | API Gemini ou API Groq | Les deux fournissent des outils officiels et un accès de prototypage gratuit. |
-| Calcul en notebook | Kaggle Notebooks ou Google Colab | Commence sans installer de pilotes GPU. |
+| Calcul en notebook | Kaggle Notebooks ou Google Colab | Commence sans installer de pilotes GPU; voir le [guide GPU gratuits](../guides/free-gpu.fr.md). |
 | Apprentissage | Practical Deep Learning, puis le cours LLM de Hugging Face | Des bases pratiques avant la spécialisation LLM. |
 
 ## Rester réellement à 0 $

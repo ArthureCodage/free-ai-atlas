@@ -25,6 +25,9 @@ FREE_LABELS_FR = {
     "open-source": "Open source",
     "free-compute": "Calcul gratuit",
 }
+# Statuses a reader must see before choosing a resource; "active" needs no label.
+STATUS_LABELS = {"watch": "Watch", "deprecated": "Deprecated"}
+STATUS_LABELS_FR = {"watch": "À surveiller", "deprecated": "Abandonné"}
 
 
 def markdown_table(resources: list[dict], french: bool = False) -> str:
@@ -39,11 +42,14 @@ def markdown_table(resources: list[dict], french: bool = False) -> str:
             "|---|---|---|---|---|---|",
         ]
     labels = FREE_LABELS_FR if french else FREE_LABELS
+    statuses = STATUS_LABELS_FR if french else STATUS_LABELS
     for item in resources:
+        status = statuses.get(item["status"])
         lines.append(
-            "| [{name}]({url}) | {category} | {free_type} | {access} | {difficulty} | {verified} |".format(
+            "| [{name}]({url}){status} | {category} | {free_type} | {access} | {difficulty} | {verified} |".format(
                 name=item["name"],
                 url=item["homepage"],
+                status=f" — **{status}**" if status else "",
                 category=item["category"],
                 free_type=labels[item["free_type"]],
                 access=item["access"],
@@ -67,12 +73,15 @@ def catalog_markdown(resources: list[dict], french: bool = False) -> str:
         best_for = item["best_for_fr"] if french else item["best_for"]
         limits = item["limits_fr"] if french else item["limits"]
         labels = FREE_LABELS_FR if french else FREE_LABELS
+        status = (STATUS_LABELS_FR if french else STATUS_LABELS).get(item["status"])
+        status_lines = [f"- **{'Statut' if french else 'Status'}:** {status}"] if status else []
         output.extend(
             [
                 f"## {item['name']}",
                 "",
                 description,
                 "",
+                *status_lines,
                 f"- **{'Idéal pour' if french else 'Best for'}:** {best_for}",
                 f"- **{'Gratuité' if french else 'Free access'}:** {labels[item['free_type']]}",
                 f"- **{'Limites' if french else 'Limits'}:** {limits}",

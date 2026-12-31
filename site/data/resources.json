@@ -2,7 +2,7 @@
   "meta": {
     "resource_count": 76,
     "category_count": 17,
-    "latest_verification": "2026-12-12",
+    "latest_verification": "2026-12-31",
     "open_source_count": 57,
     "local_count": 54,
     "no_account_count": 62,
@@ -34,10 +34,12 @@
       "limits": "Requires API keys for external LLM providers.",
       "limits_fr": "Nécessite des clés API pour les fournisseurs LLM externes.",
       "caveats": [
+        "Repository is archived on GitHub and no longer maintained; Microsoft directs new projects to Microsoft Agent Framework.",
         "Complex setup for multi-agent conversations.",
         "Requires understanding of agent patterns."
       ],
       "caveats_fr": [
+        "Le dépôt est archivé sur GitHub et n'est plus maintenu; Microsoft dirige les nouveaux projets vers Microsoft Agent Framework.",
         "Configuration complexe pour les conversations multi-agents.",
         "Nécessite une compréhension des motifs d'agents."
       ],
@@ -52,8 +54,8 @@
         "type": "official-repository",
         "official": true
       },
-      "last_verified": "2026-11-10",
-      "status": "active",
+      "last_verified": "2026-12-31",
+      "status": "deprecated",
       "confidence": "high"
     },
     {
@@ -1015,10 +1017,12 @@
       "limits": "Performance depends on hardware and selected LLM provider.",
       "limits_fr": "Les performances dépendent du matériel et du fournisseur LLM sélectionné.",
       "caveats": [
+        "The official README states that the repository is no longer actively maintained; 2.0.0 is the final release.",
         "Requires API keys for external LLM providers.",
         "Some features are in beta."
       ],
       "caveats_fr": [
+        "Le README officiel indique que le dépôt n'est plus activement maintenu; la version 2.0.0 est la dernière.",
         "Nécessite des clés API pour les fournisseurs LLM externes.",
         "Certaines fonctionnalités sont en bêta."
       ],
@@ -1033,8 +1037,8 @@
         "type": "official-repository",
         "official": true
       },
-      "last_verified": "2026-11-10",
-      "status": "active",
+      "last_verified": "2026-12-31",
+      "status": "deprecated",
       "confidence": "high"
     },
     {
@@ -1146,8 +1150,8 @@
       "commercial_use": "depends",
       "privacy": "provider-processed",
       "license": null,
-      "limits": "The official guide describes a weekly GPU quota around 30 hours or sometimes higher, depending on demand and resources.",
-      "limits_fr": "Le guide officiel décrit un quota GPU hebdomadaire d’environ 30 heures, parfois plus, selon la demande et les ressources.",
+      "limits": "The official guide describes a weekly GPU quota around 30 hours or sometimes higher, depending on demand and resources. GPU sessions run up to 12 hours on one Tesla P100 or two Tesla T4.",
+      "limits_fr": "Le guide officiel décrit un quota GPU hebdomadaire d’environ 30 heures, parfois plus, selon la demande et les ressources. Une session GPU dure jusqu’à 12 heures sur un Tesla P100 ou deux Tesla T4.",
       "caveats": [
         "Accelerator type, quota, and availability can change; actively stop unused sessions."
       ],
@@ -1165,7 +1169,7 @@
         "type": "official-docs",
         "official": true
       },
-      "last_verified": "2026-12-12",
+      "last_verified": "2026-12-31",
       "status": "active",
       "confidence": "high"
     },
@@ -1522,10 +1526,12 @@
       "limits": "Performance depends on GPU and model selection.",
       "limits_fr": "Les performances dépendent du GPU et de la sélection du modèle.",
       "caveats": [
+        "No commits have been pushed to the official repository since July 2025.",
         "Requires GPU with sufficient VRAM.",
         "Model licenses vary."
       ],
       "caveats_fr": [
+        "Aucun commit n'a été poussé dans le dépôt officiel depuis juillet 2025.",
         "Nécessite un GPU avec suffisamment de VRAM.",
         "Les licences des modèles varient."
       ],
@@ -1540,8 +1546,8 @@
         "type": "official-repository",
         "official": true
       },
-      "last_verified": "2026-11-10",
-      "status": "active",
+      "last_verified": "2026-12-31",
+      "status": "watch",
       "confidence": "high"
     },
     {
@@ -2891,10 +2897,12 @@
       "limits": "Requires GPU for optimal performance.",
       "limits_fr": "Nécessite un GPU pour des performances optimales.",
       "caveats": [
+        "No commits have been pushed to the official repository since August 2024.",
         "Requires GPU for optimal performance.",
         "Generation can be slow on CPU."
       ],
       "caveats_fr": [
+        "Aucun commit n'a été poussé dans le dépôt officiel depuis août 2024.",
         "Nécessite un GPU pour des performances optimales.",
         "La génération peut être lente sur CPU."
       ],
@@ -2909,8 +2917,8 @@
         "type": "official-repository",
         "official": true
       },
-      "last_verified": "2026-11-10",
-      "status": "active",
+      "last_verified": "2026-12-31",
+      "status": "watch",
       "confidence": "high"
     },
     {
@@ -2938,10 +2946,12 @@
       "limits": "Performance depends on hardware; GPU recommended.",
       "limits_fr": "Les performances dépendent du matériel; GPU recommandé.",
       "caveats": [
+        "No commits have been pushed to the official repository since August 2024.",
         "Requires GPU for optimal performance.",
         "Voice cloning requires training data."
       ],
       "caveats_fr": [
+        "Aucun commit n'a été poussé dans le dépôt officiel depuis août 2024.",
         "Nécessite un GPU pour des performances optimales.",
         "Le clonage de voix nécessite des données d'entraînement."
       ],
@@ -2956,8 +2966,8 @@
         "type": "official-repository",
         "official": true
       },
-      "last_verified": "2026-11-10",
-      "status": "active",
+      "last_verified": "2026-12-31",
+      "status": "watch",
       "confidence": "high"
     },
     {

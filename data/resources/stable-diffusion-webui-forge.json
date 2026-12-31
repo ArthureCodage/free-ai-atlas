@@ -18,11 +18,11 @@
   "license": "AGPL-3.0",
   "limits": "Performance depends on GPU and model selection.",
   "limits_fr": "Les performances dépendent du GPU et de la sélection du modèle.",
-  "caveats": ["Requires GPU with sufficient VRAM.", "Model licenses vary."],
-  "caveats_fr": ["Nécessite un GPU avec suffisamment de VRAM.", "Les licences des modèles varient."],
+  "caveats": ["No commits have been pushed to the official repository since July 2025.", "Requires GPU with sufficient VRAM.", "Model licenses vary."],
+  "caveats_fr": ["Aucun commit n'a été poussé dans le dépôt officiel depuis juillet 2025.", "Nécessite un GPU avec suffisamment de VRAM.", "Les licences des modèles varient."],
   "tags": ["stable-diffusion", "image-generation", "webui", "generative"],
   "source": {"url": "https://github.com/lllyasviel/stable-diffusion-webui-forge", "type": "official-repository", "official": true},
-  "last_verified": "2026-11-10",
-  "status": "active",
+  "last_verified": "2026-12-31",
+  "status": "watch",
   "confidence": "high"
 }

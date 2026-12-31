@@ -6,15 +6,17 @@ Every claim below points to an official source. Limits can change; check the ver
 
 A framework for building multi-agent conversations with support for complex workflows and tool integration.
 
+- **Status:** Deprecated
 - **Best for:** Building multi-agent AI systems
 - **Free access:** Open source
 - **Limits:** Requires API keys for external LLM providers.
 - **License:** MIT
 - **Privacy:** local
-- **Verified:** 2026-11-10 — [official source](https://github.com/microsoft/autogen)
+- **Verified:** 2026-12-31 — [official source](https://github.com/microsoft/autogen)
 
 **Caveats**
 
+- Repository is archived on GitHub and no longer maintained; Microsoft directs new projects to Microsoft Agent Framework.
 - Complex setup for multi-agent conversations.
 - Requires understanding of agent patterns.
 
@@ -85,6 +87,7 @@ Google's developer API offers free input and output tokens on selected models wi
 
 A GitHub-hosted model catalog and playground for rate-limited prototyping, with SDK examples and access controlled by the user's GitHub plan and model tier.
 
+- **Status:** Deprecated
 - **Best for:** Testing model APIs inside a GitHub workflow
 - **Free access:** Free tier
 - **Limits:** Service retired on July 30, 2026. The playground, model catalog, and inference API are no longer available.
@@ -337,15 +340,17 @@ An AI coding assistant that runs in your terminal with support for multiple LLM 
 
 An open-source AI code assistant that integrates with VS Code and JetBrains IDEs with support for multiple LLM providers.
 
+- **Status:** Deprecated
 - **Best for:** IDE-integrated AI coding assistant
 - **Free access:** Open source
 - **Limits:** Performance depends on hardware and selected LLM provider.
 - **License:** Apache-2.0
 - **Privacy:** local
-- **Verified:** 2026-11-10 — [official source](https://github.com/continuedev/continue)
+- **Verified:** 2026-12-31 — [official source](https://github.com/continuedev/continue)
 
 **Caveats**
 
+- The official README states that the repository is no longer actively maintained; 2.0.0 is the final release.
 - Requires API keys for external LLM providers.
 - Some features are in beta.
 
@@ -386,10 +391,10 @@ A hosted notebook environment with free accelerator access for machine-learning 
 
 - **Best for:** Structured GPU notebook practice and competitions
 - **Free access:** Free compute
-- **Limits:** The official guide describes a weekly GPU quota around 30 hours or sometimes higher, depending on demand and resources.
+- **Limits:** The official guide describes a weekly GPU quota around 30 hours or sometimes higher, depending on demand and resources. GPU sessions run up to 12 hours on one Tesla P100 or two Tesla T4.
 - **License:** Variable or proprietary
 - **Privacy:** provider-processed
-- **Verified:** 2026-12-12 — [official source](https://www.kaggle.com/docs/efficient-gpu-usage)
+- **Verified:** 2026-12-31 — [official source](https://www.kaggle.com/docs/efficient-gpu-usage)
 
 **Caveats**
 
@@ -511,15 +516,17 @@ A professional-grade creative engine for Stable Diffusion models with a focus on
 
 A modified version of Automatic1111's Stable Diffusion WebUI with performance improvements and new features for image generation.
 
+- **Status:** Watch
 - **Best for:** Advanced image generation with Stable Diffusion
 - **Free access:** Open source
 - **Limits:** Performance depends on GPU and model selection.
 - **License:** AGPL-3.0
 - **Privacy:** local
-- **Verified:** 2026-11-10 — [official source](https://github.com/lllyasviel/stable-diffusion-webui-forge)
+- **Verified:** 2026-12-31 — [official source](https://github.com/lllyasviel/stable-diffusion-webui-forge)
 
 **Caveats**
 
+- No commits have been pushed to the official repository since July 2025.
 - Requires GPU with sufficient VRAM.
 - Model licenses vary.
 
@@ -543,6 +550,7 @@ A cross-platform, high-performance ML inferencing and training accelerator compa
 
 A production-ready inference solution for running LLMs with support for quantization, streaming, and continuous batching.
 
+- **Status:** Deprecated
 - **Best for:** Production LLM inference
 - **Free access:** Open source
 - **Limits:** Requires GPU with sufficient VRAM for optimal performance.
@@ -671,6 +679,7 @@ A free open-source AI and machine-learning curriculum with 950+ hands-on Jupyter
 
 A free and open-source chatbot that runs locally on your computer with no data leaving your device.
 
+- **Status:** Watch
 - **Best for:** Private chatbot on your computer
 - **Free access:** Open source
 - **Limits:** Speed, context, and model size depend on CPU, RAM, storage, and model licenses.
@@ -976,15 +985,17 @@ A library for audio processing and generation with support for music, sound effe
 
 A transformer-based text-to-audio model capable of generating highly realistic multilingual speech with non-verbal sounds.
 
+- **Status:** Watch
 - **Best for:** Realistic speech with non-verbal sounds
 - **Free access:** Open source
 - **Limits:** Requires GPU for optimal performance.
 - **License:** MIT
 - **Privacy:** local
-- **Verified:** 2026-11-10 — [official source](https://github.com/suno-ai/bark)
+- **Verified:** 2026-12-31 — [official source](https://github.com/suno-ai/bark)
 
 **Caveats**
 
+- No commits have been pushed to the official repository since August 2024.
 - Requires GPU for optimal performance.
 - Generation can be slow on CPU.
 
@@ -992,15 +1003,17 @@ A transformer-based text-to-audio model capable of generating highly realistic m
 
 An open-source text-to-speech library with support for multiple languages, voice cloning, and high-quality synthesis.
 
+- **Status:** Watch
 - **Best for:** Custom text-to-speech with voice cloning
 - **Free access:** Open source
 - **Limits:** Performance depends on hardware; GPU recommended.
 - **License:** MPL-2.0
 - **Privacy:** local
-- **Verified:** 2026-11-10 — [official source](https://github.com/coqui-ai/TTS)
+- **Verified:** 2026-12-31 — [official source](https://github.com/coqui-ai/TTS)
 
 **Caveats**
 
+- No commits have been pushed to the official repository since August 2024.
 - Requires GPU for optimal performance.
 - Voice cloning requires training data.
 
@@ -1073,6 +1086,7 @@ An open-source automatic speech recognition (ASR) system trained on 680,000 hour
 
 A free tier text-to-speech service with high-quality voice synthesis and support for multiple languages and voice cloning.
 
+- **Status:** Deprecated
 - **Best for:** Text-to-speech with voice cloning
 - **Free access:** Free tier
 - **Limits:** Free tier limited to 12,500 characters per month; paid plans available.

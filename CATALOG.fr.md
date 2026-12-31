@@ -6,15 +6,17 @@ Chaque affirmation ci-dessous renvoie à une source officielle. Les limites peuv
 
 Un cadre pour construire des conversations multi-agents avec support pour les flux de travail complexes et l'intégration d'outils.
 
+- **Statut:** Abandonné
 - **Idéal pour:** Construire des systèmes IA multi-agents
 - **Gratuité:** Open source
 - **Limites:** Nécessite des clés API pour les fournisseurs LLM externes.
 - **Licence:** MIT
 - **Confidentialité:** local
-- **Vérifié:** 2026-11-10 — [source officielle](https://github.com/microsoft/autogen)
+- **Vérifié:** 2026-12-31 — [source officielle](https://github.com/microsoft/autogen)
 
 **À savoir**
 
+- Le dépôt est archivé sur GitHub et n'est plus maintenu; Microsoft dirige les nouveaux projets vers Microsoft Agent Framework.
 - Configuration complexe pour les conversations multi-agents.
 - Nécessite une compréhension des motifs d'agents.
 
@@ -85,6 +87,7 @@ L’API de développement de Google offre gratuitement les jetons d’entrée et
 
 Un catalogue et terrain d’essai de modèles hébergé par GitHub pour le prototypage limité, avec exemples SDK et accès selon le forfait et le modèle.
 
+- **Statut:** Abandonné
 - **Idéal pour:** Tester des API de modèles dans un flux GitHub
 - **Gratuité:** Offre gratuite
 - **Limites:** Service arrêté le 30 juillet 2026. Le terrain d’essai, le catalogue de modèles et l’API d’inférence ne sont plus disponibles.
@@ -337,15 +340,17 @@ Un assistant de code IA qui s'exécute dans votre terminal avec support pour plu
 
 Un assistant de code IA open source qui s'intègre avec VS Code et les IDEs JetBrains avec support pour plusieurs fournisseurs de LLM.
 
+- **Statut:** Abandonné
 - **Idéal pour:** Assistant de code IA intégré à l'IDE
 - **Gratuité:** Open source
 - **Limites:** Les performances dépendent du matériel et du fournisseur LLM sélectionné.
 - **Licence:** Apache-2.0
 - **Confidentialité:** local
-- **Vérifié:** 2026-11-10 — [source officielle](https://github.com/continuedev/continue)
+- **Vérifié:** 2026-12-31 — [source officielle](https://github.com/continuedev/continue)
 
 **À savoir**
 
+- Le README officiel indique que le dépôt n'est plus activement maintenu; la version 2.0.0 est la dernière.
 - Nécessite des clés API pour les fournisseurs LLM externes.
 - Certaines fonctionnalités sont en bêta.
 
@@ -386,10 +391,10 @@ Un environnement de notebooks hébergé avec accélérateurs gratuits pour l’a
 
 - **Idéal pour:** La pratique structurée sur GPU et les compétitions
 - **Gratuité:** Calcul gratuit
-- **Limites:** Le guide officiel décrit un quota GPU hebdomadaire d’environ 30 heures, parfois plus, selon la demande et les ressources.
+- **Limites:** Le guide officiel décrit un quota GPU hebdomadaire d’environ 30 heures, parfois plus, selon la demande et les ressources. Une session GPU dure jusqu’à 12 heures sur un Tesla P100 ou deux Tesla T4.
 - **Licence:** Variable ou propriétaire
 - **Confidentialité:** provider-processed
-- **Vérifié:** 2026-12-12 — [source officielle](https://www.kaggle.com/docs/efficient-gpu-usage)
+- **Vérifié:** 2026-12-31 — [source officielle](https://www.kaggle.com/docs/efficient-gpu-usage)
 
 **À savoir**
 
@@ -511,15 +516,17 @@ Un moteur créatif de niveau professionnel pour les modèles Stable Diffusion av
 
 Une version modifiée du Stable Diffusion WebUI d'Automatic1111 avec des améliorations de performance et de nouvelles fonctionnalités pour la génération d'images.
 
+- **Statut:** À surveiller
 - **Idéal pour:** Génération d'images avancée avec Stable Diffusion
 - **Gratuité:** Open source
 - **Limites:** Les performances dépendent du GPU et de la sélection du modèle.
 - **Licence:** AGPL-3.0
 - **Confidentialité:** local
-- **Vérifié:** 2026-11-10 — [source officielle](https://github.com/lllyasviel/stable-diffusion-webui-forge)
+- **Vérifié:** 2026-12-31 — [source officielle](https://github.com/lllyasviel/stable-diffusion-webui-forge)
 
 **À savoir**
 
+- Aucun commit n'a été poussé dans le dépôt officiel depuis juillet 2025.
 - Nécessite un GPU avec suffisamment de VRAM.
 - Les licences des modèles varient.
 
@@ -543,6 +550,7 @@ Un accélérateur d'inférence et d'entraînement ML multiplateforme et haute pe
 
 Une solution d'inférence prête pour la production pour exécuter des LLMs avec support pour la quantification, le streaming et le traitement par lots continu.
 
+- **Statut:** Abandonné
 - **Idéal pour:** Inférence LLM en production
 - **Gratuité:** Open source
 - **Limites:** Nécessite un GPU avec suffisamment de VRAM pour des performances optimales.
@@ -671,6 +679,7 @@ Un programme gratuit et open source d’apprentissage de l’IA et de l’appren
 
 Un chatbot gratuit et open source qui s'exécute localement sur votre ordinateur sans que les données quittent votre appareil.
 
+- **Statut:** À surveiller
 - **Idéal pour:** Chatbot privé sur votre ordinateur
 - **Gratuité:** Open source
 - **Limites:** La vitesse, le contexte et la taille du modèle dépendent du CPU, de la RAM, du stockage et des licences.
@@ -976,15 +985,17 @@ Une bibliothèque pour le traitement et la génération audio avec support pour 
 
 Un modèle de synthèse text-audio basé sur des transformateurs capable de générer de la parole multilingue très réaliste avec des sons non verbaux.
 
+- **Statut:** À surveiller
 - **Idéal pour:** Parole réaliste avec des sons non verbaux
 - **Gratuité:** Open source
 - **Limites:** Nécessite un GPU pour des performances optimales.
 - **Licence:** MIT
 - **Confidentialité:** local
-- **Vérifié:** 2026-11-10 — [source officielle](https://github.com/suno-ai/bark)
+- **Vérifié:** 2026-12-31 — [source officielle](https://github.com/suno-ai/bark)
 
 **À savoir**
 
+- Aucun commit n'a été poussé dans le dépôt officiel depuis août 2024.
 - Nécessite un GPU pour des performances optimales.
 - La génération peut être lente sur CPU.
 
@@ -992,15 +1003,17 @@ Un modèle de synthèse text-audio basé sur des transformateurs capable de gén
 
 Une bibliothèque open source de synthèse vocale avec support pour plusieurs langues, le clonage de voix et une synthèse de haute qualité.
 
+- **Statut:** À surveiller
 - **Idéal pour:** Synthèse vocale personnalisée avec clonage de voix
 - **Gratuité:** Open source
 - **Limites:** Les performances dépendent du matériel; GPU recommandé.
 - **Licence:** MPL-2.0
 - **Confidentialité:** local
-- **Vérifié:** 2026-11-10 — [source officielle](https://github.com/coqui-ai/TTS)
+- **Vérifié:** 2026-12-31 — [source officielle](https://github.com/coqui-ai/TTS)
 
 **À savoir**
 
+- Aucun commit n'a été poussé dans le dépôt officiel depuis août 2024.
 - Nécessite un GPU pour des performances optimales.
 - Le clonage de voix nécessite des données d'entraînement.
 
@@ -1073,6 +1086,7 @@ Un système open source de reconnaissance vocale automatique (ASR) entraîné su
 
 Un service de synthèse vocale gratuit avec une synthèse de voix de haute qualité et support pour plusieurs langues et le clonage de voix.
 
+- **Statut:** Abandonné
 - **Idéal pour:** Synthèse vocale avec clonage de voix
 - **Gratuité:** Offre gratuite
 - **Limites:** Le tier gratuit est limité à 12 500 caractères par mois; des plans payants disponibles.
