@@ -6,15 +6,17 @@ Chaque affirmation ci-dessous renvoie à une source officielle. Les limites peuv
 
 Un cadre pour construire des conversations multi-agents avec support pour les flux de travail complexes et l'intégration d'outils.
 
+- **Statut:** Abandonné
 - **Idéal pour:** Construire des systèmes IA multi-agents
 - **Gratuité:** Open source
 - **Limites:** Nécessite des clés API pour les fournisseurs LLM externes.
 - **Licence:** MIT
 - **Confidentialité:** local
-- **Vérifié:** 2026-11-10 — [source officielle](https://github.com/microsoft/autogen)
+- **Vérifié:** 2026-12-31 — [source officielle](https://github.com/microsoft/autogen)
 
 **À savoir**
 
+- Le dépôt est archivé sur GitHub et n'est plus maintenu; Microsoft dirige les nouveaux projets vers Microsoft Agent Framework.
 - Configuration complexe pour les conversations multi-agents.
 - Nécessite une compréhension des motifs d'agents.
 
@@ -75,7 +77,7 @@ L’API de développement de Google offre gratuitement les jetons d’entrée et
 - **Limites:** Seuls certains modèles et fonctions ont une offre gratuite; les quotas et la disponibilité varient selon le modèle et la région.
 - **Licence:** Variable ou propriétaire
 - **Confidentialité:** provider-processed
-- **Vérifié:** 2026-09-26 — [source officielle](https://ai.google.dev/gemini-api/docs/pricing)
+- **Vérifié:** 2026-12-12 — [source officielle](https://ai.google.dev/gemini-api/docs/pricing)
 
 **À savoir**
 
@@ -85,6 +87,7 @@ L’API de développement de Google offre gratuitement les jetons d’entrée et
 
 Un catalogue et terrain d’essai de modèles hébergé par GitHub pour le prototypage limité, avec exemples SDK et accès selon le forfait et le modèle.
 
+- **Statut:** Abandonné
 - **Idéal pour:** Tester des API de modèles dans un flux GitHub
 - **Gratuité:** Offre gratuite
 - **Limites:** Service arrêté le 30 juillet 2026. Le terrain d’essai, le catalogue de modèles et l’API d’inférence ne sont plus disponibles.
@@ -106,7 +109,7 @@ Une API d’inférence hébergée axée sur la rapidité, avec des limites gratu
 - **Limites:** Les limites s’appliquent à l’organisation et varient par modèle selon les requêtes et jetons par minute ou par jour.
 - **Licence:** Variable ou propriétaire
 - **Confidentialité:** provider-processed
-- **Vérifié:** 2026-09-26 — [source officielle](https://console.groq.com/docs/rate-limits)
+- **Vérifié:** 2026-12-12 — [source officielle](https://console.groq.com/docs/rate-limits)
 
 **À savoir**
 
@@ -121,7 +124,7 @@ Une API hébergée compatible OpenAI et une interface de clavardage qui achemine
 - **Limites:** L’offre gratuite de base annonce plus de 25 modèles et 50 requêtes par jour; les modèles et la capacité des fournisseurs peuvent changer.
 - **Licence:** Variable ou propriétaire
 - **Confidentialité:** provider-processed
-- **Vérifié:** 2026-09-26 — [source officielle](https://openrouter.ai/pricing)
+- **Vérifié:** 2026-12-12 — [source officielle](https://openrouter.ai/pricing)
 
 **À savoir**
 
@@ -201,7 +204,7 @@ Un assistant généraliste hébergé avec recherche web et accès limité aux fi
 - **Limites:** L’offre à 0 $ donne un accès limité aux modèles et fonctions avancés; la disponibilité et les plafonds peuvent changer.
 - **Licence:** Variable ou propriétaire
 - **Confidentialité:** provider-processed
-- **Vérifié:** 2026-09-26 — [source officielle](https://openai.com/chatgpt/pricing)
+- **Vérifié:** 2026-12-12 — [source officielle](https://openai.com/chatgpt/pricing)
 
 **À savoir**
 
@@ -213,10 +216,10 @@ L’assistant hébergé d’Anthropic offre une version gratuite dans les régio
 
 - **Idéal pour:** La rédaction, l’analyse et le travail soigné sur des documents
 - **Gratuité:** Freemium
-- **Limites:** L’usage gratuit est limité par session et varie selon la demande, la longueur des conversations, les fichiers et la capacité du modèle.
+- **Limites:** L’usage gratuit est limité par session, avec moins d’utilisation que l’offre Pro; le nombre de messages varie selon la longueur des messages et les fichiers joints.
 - **Licence:** Variable ou propriétaire
 - **Confidentialité:** provider-processed
-- **Vérifié:** 2026-09-26 — [source officielle](https://support.claude.com/en/articles/8325606-what-is-the-pro-plan)
+- **Vérifié:** 2026-12-12 — [source officielle](https://support.claude.com/en/articles/8325606-what-is-the-pro-plan)
 
 **À savoir**
 
@@ -231,7 +234,7 @@ L’assistant hébergé de Google fournit un accès standard sans abonnement IA,
 - **Limites:** Les limites standard dépendent du calcul, se renouvellent avec le temps et peuvent varier selon les essais, la demande et les fonctions disponibles.
 - **Licence:** Variable ou propriétaire
 - **Confidentialité:** provider-processed
-- **Vérifié:** 2026-09-26 — [source officielle](https://support.google.com/gemini/answer/16275805?hl=en)
+- **Vérifié:** 2026-12-12 — [source officielle](https://support.google.com/gemini/answer/16275805?hl=en)
 
 **À savoir**
 
@@ -259,15 +262,15 @@ Une application de bureau pour exécuter des chatbots IA locaux avec support pou
 
 - **Idéal pour:** Interface de chatbot IA local moderne
 - **Gratuité:** Offre gratuite
-- **Limites:** Gratuit pour usage personnel; la version Pro a des fonctionnalités supplémentaires.
+- **Limites:** Msty Studio Desktop a une offre gratuite pour un usage personnel et non commercial, avec certaines fonctions limitées; l’usage au travail et les fonctions avancées demandent une licence Aurum payante.
 - **Licence:** proprietary
 - **Confidentialité:** local
-- **Vérifié:** 2026-09-26 — [source officielle](https://msty.app)
+- **Vérifié:** 2026-12-12 — [source officielle](https://msty.ai/terms/)
 
 **À savoir**
 
-- L'usage commercial nécessite une licence.
-- Limité aux plateformes supportées.
+- La licence gratuite exclut l’usage pour un travail rémunéré; les licences Aurum sont l’option commerciale.
+- Plusieurs fonctions sont limitées ou absentes dans l’offre gratuite.
 
 ## Open WebUI
 
@@ -295,7 +298,7 @@ Un moteur de réponses dont l’offre Standard gratuite comprend des recherches 
 - **Limites:** Les recherches de base sont pratiquement illimitées; les recherches Pro et les fichiers sont fortement limités dans l’offre Standard.
 - **Licence:** Variable ou propriétaire
 - **Confidentialité:** provider-processed
-- **Vérifié:** 2026-09-26 — [source officielle](https://www.perplexity.ai/help-center/en/articles/11187416-which-perplexity-subscription-plan-is-right-for-you)
+- **Vérifié:** 2026-12-12 — [source officielle](https://www.perplexity.ai/help-center/en/articles/11187416-which-perplexity-subscription-plan-is-right-for-you)
 
 **À savoir**
 
@@ -307,14 +310,15 @@ Un assistant d’étude en ligne pour comparer les réponses de trois modèles d
 
 - **Idéal pour:** Comparer des explications pour des questions d’étude
 - **Gratuité:** Freemium
-- **Limites:** L’offre publique à 0 $ comprend la comparaison de trois modèles, le vote, la révélation des modèles et l’historique enregistré. Un compte est nécessaire. Le choix des modèles et la comparaison de six modèles nécessitent Supporter. Les fonctions gratuites et les offres payantes peuvent varier selon le pays et la plateforme.
+- **Limites:** L’offre publique à 0 $ comprend la comparaison de trois modèles, le vote, la révélation des modèles, l’historique enregistré, 10 images générées par mois et 2 Go de stockage. La page d’accueil demande un compte; les conditions mentionnent un usage anonyme limité. Le choix des modèles et la comparaison de six modèles nécessitent Supporter; une offre Plus existe dans certains pays. Les fonctions gratuites et les offres payantes peuvent varier selon le pays et la plateforme.
 - **Licence:** Variable ou propriétaire
 - **Confidentialité:** provider-processed
-- **Vérifié:** 2026-11-17 — [source officielle](https://studyarena.com/pricing)
+- **Vérifié:** 2026-12-31 — [source officielle](https://studyarena.com/pricing)
 
 **À savoir**
 
 - Les requêtes et pièces jointes sont envoyées à plusieurs fournisseurs d’IA tiers ; consultez la politique de confidentialité avant de transmettre des informations sensibles.
+- StudyArena indique vendre sous licence à des laboratoires d’IA des résultats agrégés, établis à partir de votes et de résultats anonymisés.
 - Les réponses de l’IA peuvent être inexactes. Vérifiez les explications et respectez les règles de votre établissement concernant l’IA.
 - Il faut avoir au moins 13 ans ou l’âge minimum local supérieur ; une autorisation parentale est nécessaire avant la majorité locale. Les droits sur les réponses dépendent aussi des conditions des fournisseurs sélectionnés.
 
@@ -354,15 +358,17 @@ Un assistant de code IA qui s'exécute dans votre terminal avec support pour plu
 
 Un assistant de code IA open source qui s'intègre avec VS Code et les IDEs JetBrains avec support pour plusieurs fournisseurs de LLM.
 
+- **Statut:** Abandonné
 - **Idéal pour:** Assistant de code IA intégré à l'IDE
 - **Gratuité:** Open source
 - **Limites:** Les performances dépendent du matériel et du fournisseur LLM sélectionné.
 - **Licence:** Apache-2.0
 - **Confidentialité:** local
-- **Vérifié:** 2026-11-10 — [source officielle](https://github.com/continuedev/continue)
+- **Vérifié:** 2026-12-31 — [source officielle](https://github.com/continuedev/continue)
 
 **À savoir**
 
+- Le README officiel indique que le dépôt n'est plus activement maintenu; la version 2.0.0 est la dernière.
 - Nécessite des clés API pour les fournisseurs LLM externes.
 - Certaines fonctionnalités sont en bêta.
 
@@ -391,7 +397,7 @@ Un environnement Jupyter hébergé sans configuration, avec accès gratuit à du
 - **Limites:** Les ressources gratuites ne sont ni garanties ni illimitées; le matériel, l’inactivité, la durée maximale et les quotas fluctuent.
 - **Licence:** Variable ou propriétaire
 - **Confidentialité:** provider-processed
-- **Vérifié:** 2026-09-26 — [source officielle](https://research.google.com/colaboratory/faq.html)
+- **Vérifié:** 2026-12-12 — [source officielle](https://research.google.com/colaboratory/faq.html)
 
 **À savoir**
 
@@ -403,10 +409,10 @@ Un environnement de notebooks hébergé avec accélérateurs gratuits pour l’a
 
 - **Idéal pour:** La pratique structurée sur GPU et les compétitions
 - **Gratuité:** Calcul gratuit
-- **Limites:** Le guide officiel décrit un quota GPU hebdomadaire d’environ 30 heures, parfois plus, selon la demande et les ressources.
+- **Limites:** Le guide officiel décrit un quota GPU hebdomadaire d’environ 30 heures, parfois plus, selon la demande et les ressources. Une session GPU dure jusqu’à 12 heures sur un Tesla P100 ou deux Tesla T4.
 - **Licence:** Variable ou propriétaire
 - **Confidentialité:** provider-processed
-- **Vérifié:** 2026-09-26 — [source officielle](https://www.kaggle.com/docs/efficient-gpu-usage)
+- **Vérifié:** 2026-12-31 — [source officielle](https://www.kaggle.com/docs/efficient-gpu-usage)
 
 **À savoir**
 
@@ -528,15 +534,17 @@ Un moteur créatif de niveau professionnel pour les modèles Stable Diffusion av
 
 Une version modifiée du Stable Diffusion WebUI d'Automatic1111 avec des améliorations de performance et de nouvelles fonctionnalités pour la génération d'images.
 
+- **Statut:** À surveiller
 - **Idéal pour:** Génération d'images avancée avec Stable Diffusion
 - **Gratuité:** Open source
 - **Limites:** Les performances dépendent du GPU et de la sélection du modèle.
 - **Licence:** AGPL-3.0
 - **Confidentialité:** local
-- **Vérifié:** 2026-11-10 — [source officielle](https://github.com/lllyasviel/stable-diffusion-webui-forge)
+- **Vérifié:** 2026-12-31 — [source officielle](https://github.com/lllyasviel/stable-diffusion-webui-forge)
 
 **À savoir**
 
+- Aucun commit n'a été poussé dans le dépôt officiel depuis juillet 2025.
 - Nécessite un GPU avec suffisamment de VRAM.
 - Les licences des modèles varient.
 
@@ -560,6 +568,7 @@ Un accélérateur d'inférence et d'entraînement ML multiplateforme et haute pe
 
 Une solution d'inférence prête pour la production pour exécuter des LLMs avec support pour la quantification, le streaming et le traitement par lots continu.
 
+- **Statut:** Abandonné
 - **Idéal pour:** Inférence LLM en production
 - **Gratuité:** Open source
 - **Limites:** Nécessite un GPU avec suffisamment de VRAM pour des performances optimales.
@@ -614,7 +623,7 @@ Un cours gratuit et sans publicité sur les transformers, données, tokenizers, 
 - **Limites:** Le cours est gratuit et autonome; les exercices peuvent exiger un environnement local ou un service de notebooks distinct.
 - **Licence:** Apache-2.0
 - **Confidentialité:** provider-processed
-- **Vérifié:** 2026-09-26 — [source officielle](https://huggingface.co/learn/llm-course/chapter1/1)
+- **Vérifié:** 2026-12-12 — [source officielle](https://huggingface.co/learn/llm-course/chapter1/1)
 
 **À savoir**
 
@@ -661,7 +670,7 @@ Un cours gratuit et pratique de deep learning pour les personnes qui codent, cou
 - **Limites:** Le matériel du cours est gratuit; les exercices utilisent du calcul local ou des notebooks tiers avec leurs propres limites.
 - **Licence:** Variable ou propriétaire
 - **Confidentialité:** provider-processed
-- **Vérifié:** 2026-09-26 — [source officielle](https://course.fast.ai/)
+- **Vérifié:** 2026-12-12 — [source officielle](https://course.fast.ai/)
 
 **À savoir**
 
@@ -676,7 +685,7 @@ Un programme gratuit et open source d’apprentissage de l’IA et de l’appren
 - **Limites:** Le programme est accessible gratuitement sans compte ni carte bancaire. Une connexion facultative avec Google ou GitHub permet de synchroniser la progression du cours. Chaque notebook peut être exécuté dans le navigateur avec Pyodide, tandis que les tâches plus lourdes comme le fine-tuning et l’inférence de grands modèles peuvent nécessiter des ressources de calcul supplémentaires ou des services externes tels que Google Colab ou Kaggle.
 - **Licence:** MIT
 - **Confidentialité:** configurable
-- **Vérifié:** 2026-08-16 — [source officielle](https://github.com/PavanMudigonda/zero-to-ai)
+- **Vérifié:** 2026-12-12 — [source officielle](https://github.com/PavanMudigonda/zero-to-ai)
 
 **À savoir**
 
@@ -688,6 +697,7 @@ Un programme gratuit et open source d’apprentissage de l’IA et de l’appren
 
 Un chatbot gratuit et open source qui s'exécute localement sur votre ordinateur sans que les données quittent votre appareil.
 
+- **Statut:** À surveiller
 - **Idéal pour:** Chatbot privé sur votre ordinateur
 - **Gratuité:** Open source
 - **Limites:** La vitesse, le contexte et la taille du modèle dépendent du CPU, de la RAM, du stockage et des licences.
@@ -738,15 +748,15 @@ Une application de bureau pour exécuter des LLMs locaux avec une interface conv
 
 - **Idéal pour:** Hébergement LLM local facile
 - **Gratuité:** Offre gratuite
-- **Limites:** Gratuit pour usage personnel; licence commerciale requise pour usage professionnel.
+- **Limites:** Gratuit à la maison comme au travail depuis juillet 2025; les conditions de l’application limitent l’usage aux fins personnelles et aux besoins internes d’une entreprise, sans l’offrir à d’autres comme service hébergé.
 - **Licence:** proprietary
 - **Confidentialité:** local
-- **Vérifié:** 2026-09-26 — [source officielle](https://lmstudio.ai)
+- **Vérifié:** 2026-12-12 — [source officielle](https://lmstudio.ai/app-terms)
 
 **À savoir**
 
-- L'usage commercial nécessite une licence.
-- Personnalisation des modèles limitée.
+- Revendre ou héberger LM Studio comme service pour d’autres n’est pas permis par les conditions de l’application.
+- Chaque modèle téléchargé garde sa propre licence, qu’il faut respecter.
 
 ## LocalAI
 
@@ -914,15 +924,16 @@ Une plateforme pour partager et découvrir des modèles d'art IA, en particulier
 
 - **Idéal pour:** Découvrir des modèles d'art IA
 - **Gratuité:** Offre gratuite
-- **Limites:** Le tier gratuit a des limites de téléchargement; des plans payants disponibles.
+- **Limites:** Un compte gratuit permet de téléverser, télécharger, générer et gagner des Buzz; les abonnements payants ajoutent des limites plus élevées, des Buzz chaque mois et d’autres avantages.
 - **Licence:** varies
 - **Confidentialité:** provider-processed
-- **Vérifié:** 2026-09-26 — [source officielle](https://civitai.com)
+- **Vérifié:** 2026-12-12 — [source officielle](https://education.civitai.com/civitais-guide-to-membership-tiers/)
 
 **À savoir**
 
 - Nécessite un compte pour un accès complet.
 - Les licences des modèles varient.
+- Les niveaux d’abonnement et leurs limites changent avec le temps.
 
 ## Hugging Face Hub
 
@@ -933,7 +944,7 @@ Une plateforme pour héberger et partager des modèles de machine learning, des 
 - **Limites:** Le tier gratuit a des limites de stockage et de calcul; des plans payants disponibles.
 - **Licence:** Apache-2.0
 - **Confidentialité:** provider-processed
-- **Vérifié:** 2026-09-26 — [source officielle](https://github.com/huggingface/huggingface_hub)
+- **Vérifié:** 2026-12-12 — [source officielle](https://github.com/huggingface/huggingface_hub)
 
 **À savoir**
 
@@ -992,15 +1003,17 @@ Une bibliothèque pour le traitement et la génération audio avec support pour 
 
 Un modèle de synthèse text-audio basé sur des transformateurs capable de générer de la parole multilingue très réaliste avec des sons non verbaux.
 
+- **Statut:** À surveiller
 - **Idéal pour:** Parole réaliste avec des sons non verbaux
 - **Gratuité:** Open source
 - **Limites:** Nécessite un GPU pour des performances optimales.
 - **Licence:** MIT
 - **Confidentialité:** local
-- **Vérifié:** 2026-11-10 — [source officielle](https://github.com/suno-ai/bark)
+- **Vérifié:** 2026-12-31 — [source officielle](https://github.com/suno-ai/bark)
 
 **À savoir**
 
+- Aucun commit n'a été poussé dans le dépôt officiel depuis août 2024.
 - Nécessite un GPU pour des performances optimales.
 - La génération peut être lente sur CPU.
 
@@ -1008,15 +1021,17 @@ Un modèle de synthèse text-audio basé sur des transformateurs capable de gén
 
 Une bibliothèque open source de synthèse vocale avec support pour plusieurs langues, le clonage de voix et une synthèse de haute qualité.
 
+- **Statut:** À surveiller
 - **Idéal pour:** Synthèse vocale personnalisée avec clonage de voix
 - **Gratuité:** Open source
 - **Limites:** Les performances dépendent du matériel; GPU recommandé.
 - **Licence:** MPL-2.0
 - **Confidentialité:** local
-- **Vérifié:** 2026-11-10 — [source officielle](https://github.com/coqui-ai/TTS)
+- **Vérifié:** 2026-12-31 — [source officielle](https://github.com/coqui-ai/TTS)
 
 **À savoir**
 
+- Aucun commit n'a été poussé dans le dépôt officiel depuis août 2024.
 - Nécessite un GPU pour des performances optimales.
 - Le clonage de voix nécessite des données d'entraînement.
 
@@ -1027,9 +1042,9 @@ Un service gratuit de synthèse vocale utilisant l'API TTS en ligne de Microsoft
 - **Idéal pour:** Synthèse vocale gratuite avec des voix naturelles
 - **Gratuité:** Offre gratuite
 - **Limites:** Limité aux voix Microsoft Edge disponibles; nécessite une connexion Internet.
-- **Licence:** GPL-3.0
+- **Licence:** LGPL-3.0
 - **Confidentialité:** provider-processed
-- **Vérifié:** 2026-09-26 — [source officielle](https://github.com/rany2/edge-tts)
+- **Vérifié:** 2026-12-12 — [source officielle](https://github.com/rany2/edge-tts)
 
 **À savoir**
 
@@ -1042,15 +1057,16 @@ Un service de synthèse vocale gratuit avec une synthèse de voix très réalist
 
 - **Idéal pour:** Synthèse vocale de haute qualité avec tier gratuit
 - **Gratuité:** Offre gratuite
-- **Limites:** Le tier gratuit est limité à 10 000 caractères par mois; des plans payants disponibles.
+- **Limites:** L’offre gratuite inclut 10 000 crédits par mois; les offres payantes ajoutent des crédits et une licence commerciale.
 - **Licence:** proprietary
 - **Confidentialité:** provider-processed
-- **Vérifié:** 2026-09-26 — [source officielle](https://elevenlabs.io)
+- **Vérifié:** 2026-12-12 — [source officielle](https://elevenlabs.io/pricing)
 
 **À savoir**
 
 - Nécessite un compte pour l'accès.
-- Le tier gratuit a des limites de caractères.
+- Le tier gratuit a une limite de crédits par mois.
+- La licence commerciale est indiquée à partir de l’offre payante Starter.
 
 ## Faster Whisper
 
@@ -1088,6 +1104,7 @@ Un système open source de reconnaissance vocale automatique (ASR) entraîné su
 
 Un service de synthèse vocale gratuit avec une synthèse de voix de haute qualité et support pour plusieurs langues et le clonage de voix.
 
+- **Statut:** Abandonné
 - **Idéal pour:** Synthèse vocale avec clonage de voix
 - **Gratuité:** Offre gratuite
 - **Limites:** Le tier gratuit est limité à 12 500 caractères par mois; des plans payants disponibles.

@@ -5,6 +5,11 @@ All notable project changes are documented here.
 ## Unreleased
 
 - Add more verified resources and translations through reviewed contributions.
+- Mark AutoGen and Continue as deprecated, and Bark, Coqui TTS, and Stable Diffusion WebUI Forge as watch.
+- Show watch and deprecated statuses in the README and catalog.
+- Add a bilingual free GPU guide for Kaggle Notebooks and Google Colab.
+- Correct the hardware guide's memory figures and replace outdated recommendations.
+- Update the local chat recipe to Ollama 0.40.26 and Open WebUI v0.14.3.
 
 ## 0.3.0 — 2026-08-04
 

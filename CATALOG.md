@@ -6,15 +6,17 @@ Every claim below points to an official source. Limits can change; check the ver
 
 A framework for building multi-agent conversations with support for complex workflows and tool integration.
 
+- **Status:** Deprecated
 - **Best for:** Building multi-agent AI systems
 - **Free access:** Open source
 - **Limits:** Requires API keys for external LLM providers.
 - **License:** MIT
 - **Privacy:** local
-- **Verified:** 2026-11-10 — [official source](https://github.com/microsoft/autogen)
+- **Verified:** 2026-12-31 — [official source](https://github.com/microsoft/autogen)
 
 **Caveats**
 
+- Repository is archived on GitHub and no longer maintained; Microsoft directs new projects to Microsoft Agent Framework.
 - Complex setup for multi-agent conversations.
 - Requires understanding of agent patterns.
 
@@ -75,7 +77,7 @@ Google's developer API offers free input and output tokens on selected models wi
 - **Limits:** Only selected models and features have a free tier; quotas and feature availability vary by model and region.
 - **License:** Variable or proprietary
 - **Privacy:** provider-processed
-- **Verified:** 2026-09-26 — [official source](https://ai.google.dev/gemini-api/docs/pricing)
+- **Verified:** 2026-12-12 — [official source](https://ai.google.dev/gemini-api/docs/pricing)
 
 **Caveats**
 
@@ -85,6 +87,7 @@ Google's developer API offers free input and output tokens on selected models wi
 
 A GitHub-hosted model catalog and playground for rate-limited prototyping, with SDK examples and access controlled by the user's GitHub plan and model tier.
 
+- **Status:** Deprecated
 - **Best for:** Testing model APIs inside a GitHub workflow
 - **Free access:** Free tier
 - **Limits:** Service retired on July 30, 2026. The playground, model catalog, and inference API are no longer available.
@@ -106,7 +109,7 @@ A hosted inference API focused on fast responses, with model-specific free-plan 
 - **Limits:** Limits are applied at organization level and vary by model across requests per minute/day and tokens per minute/day.
 - **License:** Variable or proprietary
 - **Privacy:** provider-processed
-- **Verified:** 2026-09-26 — [official source](https://console.groq.com/docs/rate-limits)
+- **Verified:** 2026-12-12 — [official source](https://console.groq.com/docs/rate-limits)
 
 **Caveats**
 
@@ -121,7 +124,7 @@ An OpenAI-compatible hosted API and chat interface that routes requests to a rot
 - **Limits:** The base free plan lists 25+ free models and 50 requests per day; model availability and provider capacity can change.
 - **License:** Variable or proprietary
 - **Privacy:** provider-processed
-- **Verified:** 2026-09-26 — [official source](https://openrouter.ai/pricing)
+- **Verified:** 2026-12-12 — [official source](https://openrouter.ai/pricing)
 
 **Caveats**
 
@@ -201,7 +204,7 @@ A general-purpose hosted assistant with web search and limited access to files, 
 - **Limits:** The $0 plan includes limited access to advanced models and features; availability and caps can change.
 - **License:** Variable or proprietary
 - **Privacy:** provider-processed
-- **Verified:** 2026-09-26 — [official source](https://openai.com/chatgpt/pricing)
+- **Verified:** 2026-12-12 — [official source](https://openai.com/chatgpt/pricing)
 
 **Caveats**
 
@@ -213,10 +216,10 @@ Anthropic's hosted assistant offers a free version for supported locations, with
 
 - **Best for:** Writing, analysis, and careful document work
 - **Free access:** Freemium
-- **Limits:** Free usage is session-limited and can vary with demand, conversation length, files, and model capacity.
+- **Limits:** Free usage is limited per session, with less usage than Pro; the number of messages varies with message length and attached files.
 - **License:** Variable or proprietary
 - **Privacy:** provider-processed
-- **Verified:** 2026-09-26 — [official source](https://support.claude.com/en/articles/8325606-what-is-the-pro-plan)
+- **Verified:** 2026-12-12 — [official source](https://support.claude.com/en/articles/8325606-what-is-the-pro-plan)
 
 **Caveats**
 
@@ -231,7 +234,7 @@ Google's hosted assistant provides standard access without an AI subscription, i
 - **Limits:** Standard limits are compute-based, refresh over time, and may change with testing, demand, and feature availability.
 - **License:** Variable or proprietary
 - **Privacy:** provider-processed
-- **Verified:** 2026-09-26 — [official source](https://support.google.com/gemini/answer/16275805?hl=en)
+- **Verified:** 2026-12-12 — [official source](https://support.google.com/gemini/answer/16275805?hl=en)
 
 **Caveats**
 
@@ -259,15 +262,15 @@ A desktop application for running local AI chatbots with support for multiple LL
 
 - **Best for:** Modern local AI chatbot interface
 - **Free access:** Free tier
-- **Limits:** Free for personal use; Pro version has additional features.
+- **Limits:** Msty Studio Desktop has a free plan for personal, non-commercial use, with some features limited; work use and advanced features need a paid Aurum license.
 - **License:** proprietary
 - **Privacy:** local
-- **Verified:** 2026-09-26 — [official source](https://msty.app)
+- **Verified:** 2026-12-12 — [official source](https://msty.ai/terms/)
 
 **Caveats**
 
-- Commercial use requires license.
-- Limited to supported platforms.
+- The free license excludes use for paid work; Aurum licenses are the commercial option.
+- Several features are limited or unavailable on the free plan.
 
 ## Open WebUI
 
@@ -295,7 +298,7 @@ An answer engine whose Standard free plan offers practically unlimited basic sea
 - **Limits:** Basic searches are practically unlimited; Pro searches and file uploads are tightly limited on Standard.
 - **License:** Variable or proprietary
 - **Privacy:** provider-processed
-- **Verified:** 2026-09-26 — [official source](https://www.perplexity.ai/help-center/en/articles/11187416-which-perplexity-subscription-plan-is-right-for-you)
+- **Verified:** 2026-12-12 — [official source](https://www.perplexity.ai/help-center/en/articles/11187416-which-perplexity-subscription-plan-is-right-for-you)
 
 **Caveats**
 
@@ -307,14 +310,15 @@ A hosted study assistant for comparing three blind AI answers, voting for a pref
 
 - **Best for:** Comparing explanations for study questions
 - **Free access:** Freemium
-- **Limits:** The public $0 plan includes three-model comparisons, voting, model reveals and saved history. An account is required. Model choice and six-model comparisons require Supporter. Free features and paid plans can differ by country and platform.
+- **Limits:** The public $0 plan includes three-model comparisons, voting, model reveals, saved history, 10 generated images a month, and 2 GB of storage. The homepage asks for an account; the terms mention limited anonymous use. Model choice and six-model comparisons require Supporter; a Plus plan exists in some countries. Free features and paid plans can differ by country and platform.
 - **License:** Variable or proprietary
 - **Privacy:** provider-processed
-- **Verified:** 2026-11-17 — [official source](https://studyarena.com/pricing)
+- **Verified:** 2026-12-31 — [official source](https://studyarena.com/pricing)
 
 **Caveats**
 
 - Prompts and attachments are sent to multiple third-party AI providers; review the privacy policy before submitting sensitive information.
+- StudyArena says it licenses aggregate results, built from de-identified votes and outcomes, to AI labs.
 - AI answers can be inaccurate. Verify explanations and follow your school’s rules on AI assistance.
 - Users must be at least 13 or the higher local minimum; parental permission is required below the local age of majority. Output rights also depend on the selected providers’ terms.
 
@@ -354,15 +358,17 @@ An AI coding assistant that runs in your terminal with support for multiple LLM 
 
 An open-source AI code assistant that integrates with VS Code and JetBrains IDEs with support for multiple LLM providers.
 
+- **Status:** Deprecated
 - **Best for:** IDE-integrated AI coding assistant
 - **Free access:** Open source
 - **Limits:** Performance depends on hardware and selected LLM provider.
 - **License:** Apache-2.0
 - **Privacy:** local
-- **Verified:** 2026-11-10 — [official source](https://github.com/continuedev/continue)
+- **Verified:** 2026-12-31 — [official source](https://github.com/continuedev/continue)
 
 **Caveats**
 
+- The official README states that the repository is no longer actively maintained; 2.0.0 is the final release.
 - Requires API keys for external LLM providers.
 - Some features are in beta.
 
@@ -391,7 +397,7 @@ A hosted Jupyter notebook environment requiring no setup, with free-of-charge ac
 - **Limits:** Free resources are not guaranteed or unlimited; hardware, idle timeouts, maximum runtime, and usage caps fluctuate.
 - **License:** Variable or proprietary
 - **Privacy:** provider-processed
-- **Verified:** 2026-09-26 — [official source](https://research.google.com/colaboratory/faq.html)
+- **Verified:** 2026-12-12 — [official source](https://research.google.com/colaboratory/faq.html)
 
 **Caveats**
 
@@ -403,10 +409,10 @@ A hosted notebook environment with free accelerator access for machine-learning 
 
 - **Best for:** Structured GPU notebook practice and competitions
 - **Free access:** Free compute
-- **Limits:** The official guide describes a weekly GPU quota around 30 hours or sometimes higher, depending on demand and resources.
+- **Limits:** The official guide describes a weekly GPU quota around 30 hours or sometimes higher, depending on demand and resources. GPU sessions run up to 12 hours on one Tesla P100 or two Tesla T4.
 - **License:** Variable or proprietary
 - **Privacy:** provider-processed
-- **Verified:** 2026-09-26 — [official source](https://www.kaggle.com/docs/efficient-gpu-usage)
+- **Verified:** 2026-12-31 — [official source](https://www.kaggle.com/docs/efficient-gpu-usage)
 
 **Caveats**
 
@@ -528,15 +534,17 @@ A professional-grade creative engine for Stable Diffusion models with a focus on
 
 A modified version of Automatic1111's Stable Diffusion WebUI with performance improvements and new features for image generation.
 
+- **Status:** Watch
 - **Best for:** Advanced image generation with Stable Diffusion
 - **Free access:** Open source
 - **Limits:** Performance depends on GPU and model selection.
 - **License:** AGPL-3.0
 - **Privacy:** local
-- **Verified:** 2026-11-10 — [official source](https://github.com/lllyasviel/stable-diffusion-webui-forge)
+- **Verified:** 2026-12-31 — [official source](https://github.com/lllyasviel/stable-diffusion-webui-forge)
 
 **Caveats**
 
+- No commits have been pushed to the official repository since July 2025.
 - Requires GPU with sufficient VRAM.
 - Model licenses vary.
 
@@ -560,6 +568,7 @@ A cross-platform, high-performance ML inferencing and training accelerator compa
 
 A production-ready inference solution for running LLMs with support for quantization, streaming, and continuous batching.
 
+- **Status:** Deprecated
 - **Best for:** Production LLM inference
 - **Free access:** Open source
 - **Limits:** Requires GPU with sufficient VRAM for optimal performance.
@@ -614,7 +623,7 @@ A free, ad-free course covering transformers, datasets, tokenizers, model sharin
 - **Limits:** The course is free and self-paced; running exercises may require a local environment or a separate notebook service.
 - **License:** Apache-2.0
 - **Privacy:** provider-processed
-- **Verified:** 2026-09-26 — [official source](https://huggingface.co/learn/llm-course/chapter1/1)
+- **Verified:** 2026-12-12 — [official source](https://huggingface.co/learn/llm-course/chapter1/1)
 
 **Caveats**
 
@@ -661,7 +670,7 @@ A free, example-first deep-learning course for people with coding experience, co
 - **Limits:** Course material is free; hands-on work uses local or third-party notebook compute with its own limits.
 - **License:** Variable or proprietary
 - **Privacy:** provider-processed
-- **Verified:** 2026-09-26 — [official source](https://course.fast.ai/)
+- **Verified:** 2026-12-12 — [official source](https://course.fast.ai/)
 
 **Caveats**
 
@@ -676,7 +685,7 @@ A free open-source AI and machine-learning curriculum with 950+ hands-on Jupyter
 - **Limits:** The curriculum is free to access without an account or credit card. Optional Google or GitHub sign-in is available to sync course progress. Every notebook can run in the browser through Pyodide, while heavier workloads such as fine-tuning and large-model inference may require additional compute or external services such as Google Colab or Kaggle.
 - **License:** MIT
 - **Privacy:** configurable
-- **Verified:** 2026-08-16 — [official source](https://github.com/PavanMudigonda/zero-to-ai)
+- **Verified:** 2026-12-12 — [official source](https://github.com/PavanMudigonda/zero-to-ai)
 
 **Caveats**
 
@@ -688,6 +697,7 @@ A free open-source AI and machine-learning curriculum with 950+ hands-on Jupyter
 
 A free and open-source chatbot that runs locally on your computer with no data leaving your device.
 
+- **Status:** Watch
 - **Best for:** Private chatbot on your computer
 - **Free access:** Open source
 - **Limits:** Speed, context, and model size depend on CPU, RAM, storage, and model licenses.
@@ -738,15 +748,15 @@ A desktop application for running local LLMs with a user-friendly interface and 
 
 - **Best for:** Easy local LLM hosting
 - **Free access:** Free tier
-- **Limits:** Free for personal use; commercial license required for business use.
+- **Limits:** Free to use at home and at work since July 2025; the app terms limit use to personal and internal business purposes and do not allow offering it to others as a hosted service.
 - **License:** proprietary
 - **Privacy:** local
-- **Verified:** 2026-09-26 — [official source](https://lmstudio.ai)
+- **Verified:** 2026-12-12 — [official source](https://lmstudio.ai/app-terms)
 
 **Caveats**
 
-- Commercial use requires license.
-- Limited model customization.
+- Reselling or hosting LM Studio as a service for others is not allowed by the app terms.
+- Each downloaded model keeps its own license, which you must respect.
 
 ## LocalAI
 
@@ -914,15 +924,16 @@ A platform for sharing and discovering AI art models, especially for Stable Diff
 
 - **Best for:** Discovering AI art models
 - **Free access:** Free tier
-- **Limits:** Free tier has download limits; paid plans available.
+- **Limits:** A free account can upload, download, generate and earn Buzz; paid memberships add higher limits, a monthly Buzz grant and other perks.
 - **License:** varies
 - **Privacy:** provider-processed
-- **Verified:** 2026-09-26 — [official source](https://civitai.com)
+- **Verified:** 2026-12-12 — [official source](https://education.civitai.com/civitais-guide-to-membership-tiers/)
 
 **Caveats**
 
-- Requires account for full access.
+- Requires an account for full access.
 - Model licenses vary.
+- Membership tiers and limits change over time.
 
 ## Hugging Face Hub
 
@@ -933,7 +944,7 @@ A platform for hosting and sharing machine learning models, datasets, and spaces
 - **Limits:** Free tier has storage and compute limits; paid plans available.
 - **License:** Apache-2.0
 - **Privacy:** provider-processed
-- **Verified:** 2026-09-26 — [official source](https://github.com/huggingface/huggingface_hub)
+- **Verified:** 2026-12-12 — [official source](https://github.com/huggingface/huggingface_hub)
 
 **Caveats**
 
@@ -992,15 +1003,17 @@ A library for audio processing and generation with support for music, sound effe
 
 A transformer-based text-to-audio model capable of generating highly realistic multilingual speech with non-verbal sounds.
 
+- **Status:** Watch
 - **Best for:** Realistic speech with non-verbal sounds
 - **Free access:** Open source
 - **Limits:** Requires GPU for optimal performance.
 - **License:** MIT
 - **Privacy:** local
-- **Verified:** 2026-11-10 — [official source](https://github.com/suno-ai/bark)
+- **Verified:** 2026-12-31 — [official source](https://github.com/suno-ai/bark)
 
 **Caveats**
 
+- No commits have been pushed to the official repository since August 2024.
 - Requires GPU for optimal performance.
 - Generation can be slow on CPU.
 
@@ -1008,15 +1021,17 @@ A transformer-based text-to-audio model capable of generating highly realistic m
 
 An open-source text-to-speech library with support for multiple languages, voice cloning, and high-quality synthesis.
 
+- **Status:** Watch
 - **Best for:** Custom text-to-speech with voice cloning
 - **Free access:** Open source
 - **Limits:** Performance depends on hardware; GPU recommended.
 - **License:** MPL-2.0
 - **Privacy:** local
-- **Verified:** 2026-11-10 — [official source](https://github.com/coqui-ai/TTS)
+- **Verified:** 2026-12-31 — [official source](https://github.com/coqui-ai/TTS)
 
 **Caveats**
 
+- No commits have been pushed to the official repository since August 2024.
 - Requires GPU for optimal performance.
 - Voice cloning requires training data.
 
@@ -1027,9 +1042,9 @@ A free text-to-speech service using Microsoft Edge's online TTS API with support
 - **Best for:** Free text-to-speech with natural voices
 - **Free access:** Free tier
 - **Limits:** Limited to available Microsoft Edge voices; requires internet connection.
-- **License:** GPL-3.0
+- **License:** LGPL-3.0
 - **Privacy:** provider-processed
-- **Verified:** 2026-09-26 — [official source](https://github.com/rany2/edge-tts)
+- **Verified:** 2026-12-12 — [official source](https://github.com/rany2/edge-tts)
 
 **Caveats**
 
@@ -1042,15 +1057,16 @@ A free tier text-to-speech service with highly realistic voice synthesis and sup
 
 - **Best for:** High-quality text-to-speech with free tier
 - **Free access:** Free tier
-- **Limits:** Free tier limited to 10,000 characters per month; paid plans available.
+- **Limits:** The free plan includes 10,000 credits per month; paid plans add more credits and a commercial license.
 - **License:** proprietary
 - **Privacy:** provider-processed
-- **Verified:** 2026-09-26 — [official source](https://elevenlabs.io)
+- **Verified:** 2026-12-12 — [official source](https://elevenlabs.io/pricing)
 
 **Caveats**
 
 - Requires account for access.
-- Free tier has character limits.
+- Free tier has monthly credit limits.
+- The commercial license is listed from the paid Starter plan.
 
 ## Faster Whisper
 
@@ -1088,6 +1104,7 @@ An open-source automatic speech recognition (ASR) system trained on 680,000 hour
 
 A free tier text-to-speech service with high-quality voice synthesis and support for multiple languages and voice cloning.
 
+- **Status:** Deprecated
 - **Best for:** Text-to-speech with voice cloning
 - **Free access:** Free tier
 - **Limits:** Free tier limited to 12,500 characters per month; paid plans available.

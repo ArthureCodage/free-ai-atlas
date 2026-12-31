@@ -40,6 +40,7 @@ Every entry records what “free” means, its real limits, privacy model, requi
 | Install local AI on Windows, macOS, or Linux | [Local AI guides](guides/local-ai/) |
 | Build with free model APIs | [Free API stack](guides/advanced/free-api-stack.md) |
 | Generate images locally | [Image generation stack](stacks/image-generation.md) |
+| Use a free GPU in the cloud | [Free GPU guide: Kaggle and Colab](guides/free-gpu.md) |
 | Chat with private documents | [RAG and documents stack](stacks/rag-and-documents.md) |
 | Learn AI from the beginning | [Learning path](guides/start-here/README.md#learn-the-foundations) |
 | Compare tools side by side | [Open the live atlas](https://arthurecodage.github.io/free-ai-atlas/) |
@@ -52,6 +53,8 @@ Every entry records what “free” means, its real limits, privacy model, requi
 - **Free tier:** an ongoing zero-cost hosted plan with provider-defined limits.
 - **Freemium:** useful zero-cost access exists, with substantial capabilities behind paid plans.
 - **Free compute:** hosted CPU/GPU/TPU access at no charge, but availability is limited or dynamic.
+- **Watch:** still usable, but little recent activity or an uncertain future; check before relying on it.
+- **Deprecated:** retired or no longer maintained; listed for reference only.
 
 ## Verified catalog
 

@@ -8,7 +8,7 @@ This stack gives a newcomer broad capability without installing software or ente
 | Web research | Perplexity | Sources are visible and easy to open. |
 | Model exploration | Hugging Face Model Hub | Learn to read model cards and licenses. |
 | Coding prototype | Gemini Developer API or Groq API | Both have official developer tooling and free prototyping access. |
-| Notebook compute | Kaggle Notebooks or Google Colab | Start without installing GPU drivers. |
+| Notebook compute | Kaggle Notebooks or Google Colab | Start without installing GPU drivers; see the [free GPU guide](../guides/free-gpu.md). |
 | Structured learning | Practical Deep Learning, then the Hugging Face LLM Course | Practical foundations followed by LLM-specific depth. |
 
 ## Rules that keep it at $0

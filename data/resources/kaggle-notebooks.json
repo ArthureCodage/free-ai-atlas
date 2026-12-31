@@ -18,8 +18,8 @@
   "commercial_use": "depends",
   "privacy": "provider-processed",
   "license": null,
-  "limits": "The official guide describes a weekly GPU quota around 30 hours or sometimes higher, depending on demand and resources.",
-  "limits_fr": "Le guide officiel décrit un quota GPU hebdomadaire d’environ 30 heures, parfois plus, selon la demande et les ressources.",
+  "limits": "The official guide describes a weekly GPU quota around 30 hours or sometimes higher, depending on demand and resources. GPU sessions run up to 12 hours on one Tesla P100 or two Tesla T4.",
+  "limits_fr": "Le guide officiel décrit un quota GPU hebdomadaire d’environ 30 heures, parfois plus, selon la demande et les ressources. Une session GPU dure jusqu’à 12 heures sur un Tesla P100 ou deux Tesla T4.",
   "caveats": [
     "Accelerator type, quota, and availability can change; actively stop unused sessions."
   ],
@@ -37,7 +37,7 @@
     "type": "official-docs",
     "official": true
   },
-  "last_verified": "2026-09-26",
+  "last_verified": "2026-12-31",
   "status": "active",
   "confidence": "high"
 }

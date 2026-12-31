@@ -40,6 +40,7 @@ Chaque fiche explique ce que « gratuit » signifie réellement, les limites, la
 | Installer l’IA locale sous Windows, macOS ou Linux | [Guides IA locale](guides/local-ai/) |
 | Développer avec des API gratuites | [Stack API gratuites](guides/advanced/free-api-stack.md) |
 | Générer des images localement | [Stack génération d’images](stacks/image-generation.md) |
+| Utiliser un GPU gratuit dans le cloud | [Guide GPU gratuits : Kaggle et Colab](guides/free-gpu.fr.md) |
 | Discuter avec des documents privés | [Stack RAG et documents](stacks/rag-and-documents.md) |
 | Apprendre depuis le début | [Parcours d’apprentissage](guides/start-here/README.fr.md) |
 | Comparer les outils côte à côte | [Ouvre l’atlas en ligne](https://arthurecodage.github.io/free-ai-atlas/) |
@@ -52,6 +53,8 @@ Chaque fiche explique ce que « gratuit » signifie réellement, les limites, la
 - **Offre gratuite :** un service hébergé à 0 $ avec des limites définies par le fournisseur.
 - **Freemium :** une version gratuite utile existe, mais plusieurs capacités sont payantes.
 - **Calcul gratuit :** accès sans frais à du CPU, GPU ou TPU dont la disponibilité est limitée ou dynamique.
+- **À surveiller :** encore utilisable, mais peu d’activité récente ou avenir incertain; vérifie avant d’en dépendre.
+- **Abandonné :** service arrêté ou projet qui n’est plus maintenu; conservé à titre de référence.
 
 ## Catalogue vérifié
 
